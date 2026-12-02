@@ -109,27 +109,18 @@ Esa encuesta se hizo por internet y sobre todo en países de habla alemana, y ca
 
 Этот опрос проходил онлайн и в основном в немецкоязычных странах, а у каждой страны свои привычки. И всё же то, что изменение так заметно и случается за много лет до старости, меняет взгляд на то, что с нами происходит. Наши часы десятилетиями двигаются, а мы только сейчас это замечаем.
 
-## 8. Когда идти к врачу (около 0:50)
-**ES.** Dicho todo esto, hay casos en que despertarse temprano sí merece una consulta. El Instituto Nacional sobre el Envejecimiento de Estados Unidos recomienda hablar con un médico cuando una persona lleva dos o tres semanas cansada y sin poder hacer sus actividades de siempre. También conviene contarlo si los despertares tempranos vienen con tristeza o falta de ganas que se alargan por semanas. Las revisiones médicas describen que despertarse muy temprano puede acompañar a la depresión. Y quien ronca fuerte y se levanta sin sentirse descansado debería revisar que no haya apnea del sueño.
-
-La señal que más cuenta es cómo se siente la persona durante el día. Elena se siente bien, activa y con energía. Lo suyo es solo un reloj adelantado.
-
-**RU.** Сказав всё это, есть случаи, когда раннее пробуждение стоит обсудить с врачом. Национальный институт по проблемам старения в США советует поговорить с врачом, когда человек две-три недели устал и не может заниматься привычными делами. Стоит рассказать и тогда, когда ранние пробуждения сопровождаются грустью или отсутствием желания чего-либо, которые тянутся неделями. Медицинские обзоры описывают, что очень раннее пробуждение может сопровождать депрессию. А тому, кто громко храпит и встаёт неотдохнувшим, стоит проверить, нет ли апноэ сна.
-
-Главный признак это то, как человек чувствует себя днём. Элена чувствует себя хорошо, активна и полна сил. У неё это просто смещённые вперёд часы.
-
-## 9. Что делать и конец (около 1:05)
+## 8. Что делать и конец (около 1:05)
 **ES.** Cuando el reloj ya se corrió, hay unas pocas cosas razonables que sugiere el mismo instituto. Bajar las luces por la noche. Mantener el cuarto fresco y silencioso. Hacer ejercicio con regularidad, aunque no en las tres horas previas a acostarse. Nada de eso va a frenar el paso de los años, pero ayuda a que la noche sea más cómoda.
 
 Elena guarda la foto en el cajón y se sirve otro café. A mí también me parece que esas primeras horas tienen algo que el resto del día no tiene. Hay una casa quieta, nadie que pida nada y un café sin apuro. Muchas veces el mejor rato del día es justo el que parecía un castigo.
 
-Así que la próxima vez que abras los ojos a las 5 de la mañana, puedes pensar que no te falló nada. Ese reloj viene corriéndose hacia la mañana desde los 20 años, y por eso el día empieza tan temprano y tan tranquilo. ¿A qué hora se despierta tu cuerpo sin alarma? ¿Y qué haces con ese rato, el café, una caminata, no hacer nada? Cuéntamelo en los comentarios. Si este video te ayudó a entender algo de ti o de alguien que quieres, tus padres, tus abuelos, tu pareja, un amigo, suscríbete al canal y dale like. Nos vemos en el próximo.
+Así que la próxima vez que abras los ojos a las 5 de la mañana, puedes pensar que no te falló nada. Ese reloj viene corriéndose hacia la mañana desde los 20 años, y por eso el día empieza tan temprano y tan tranquilo. ¿A qué hora se despierta tu cuerpo sin alarma? ¿Y qué haces con ese rato, el café, una caminata, no hacer nada? Cuéntamelo en los comentarios. Si tú también eres de los que ven salir el sol antes que nadie en la casa, suscríbete al canal y dale like. Aquí vamos a seguir entendiendo por qué hacemos lo que hacemos todos los días. Nos vemos en el próximo.
 
 **RU.** Когда часы уже сместились, есть несколько разумных вещей, которые советует тот же институт. Приглушать свет вечером. Держать комнату прохладной и тихой. Регулярно заниматься физическими упражнениями, но не в последние три часа перед сном. Ничто из этого не остановит ход лет, но помогает сделать ночь комфортнее.
 
 Элена убирает фото в ящик и наливает ещё кофе. Мне тоже кажется, что в этих первых часах есть то, чего нет у остального дня. Тихий дом, никто ни о чём не просит и кофе без спешки. Часто лучшее время дня именно то, которое казалось наказанием.
 
-Так что в следующий раз, когда ты откроешь глаза в 5 утра, можешь подумать, что с тобой ничего не случилось. Эти часы движутся к утру с 20 лет, и поэтому день начинается так рано и так спокойно. Во сколько просыпается твоё тело без будильника? И что ты делаешь в это время: кофе, прогулка, ничего? Расскажи в комментариях. Если это видео помогло тебе понять что-то о себе или о ком-то, кого ты любишь, о родителях, бабушках и дедушках, партнёре, друге, подпишись на канал и поставь лайк. До встречи в следующем видео.
+Так что в следующий раз, когда ты откроешь глаза в 5 утра, можешь подумать, что с тобой ничего не случилось. Эти часы движутся к утру с 20 лет, и поэтому день начинается так рано и так спокойно. Во сколько просыпается твоё тело без будильника? И что ты делаешь в это время: кофе, прогулка, ничего? Расскажи в комментариях. Если ты тоже из тех, кто видит восход раньше всех в доме, подпишись на канал и поставь лайк. Здесь мы будем и дальше разбираться, почему мы делаем то, что делаем каждый день. До встречи в следующем видео.
 
 ---
 
