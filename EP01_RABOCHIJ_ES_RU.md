@@ -59,13 +59,13 @@ Investigadores de Stanford juntaron 65 estudios con personas de entre 5 y 102 a�
 ## 3. Часы внутри (около 1:05)
 **ES.** Y a las 9 se acuesta sin esfuerzo, ella que hace unos años veía una película más a las 11. Es que dentro del cuerpo hay un reloj que decide cuándo baja la temperatura, cuándo aparece la melatonina, la hormona que avisa que es de noche, y cuándo sube el cortisol, que nos prepara para el día. Investigadores de Harvard cuentan que con la edad esos tres momentos empiezan a llegar más temprano. Es como un reloj de pared que se fue adelantando de a poquito. Elena sigue viviendo con la hora de siempre, pero su cuerpo ya marca una más avanzada, y por eso el sueño le llega a las 8 y la mañana le llega a las 5.
 
-Los propios científicos aclaran que el reloj no lo explica todo, porque en un experimento con personas mayores se despertaban incluso antes de lo que ese adelanto podía justificar. La pieza que falta es la que viste a las 3 de la madrugada, el sueño liviano. Juntos explican bastante bien lo que le pasa a Elena.
+Los propios científicos aclaran que el reloj no lo explica todo, porque en un experimento con personas mayores se despertaban incluso antes de lo que ese adelanto podía justificar. La pieza que falta apareció a las 3 de la madrugada, el sueño liviano. Juntos explican bastante bien lo que le pasa a Elena.
 
 Si hasta aquí te vas reconociendo en ella, suscríbete al canal, porque falta lo más curioso, que es desde cuándo le pasa esto.
 
 **RU.** А в 9 она ложится без усилий, она, которая несколько лет назад смотрела ещё один фильм в 11. Дело в том, что внутри тела есть часы, которые решают, когда падает температура, когда появляется мелатонин, гормон, сообщающий, что наступила ночь, и когда растёт кортизол, готовящий нас ко дню. Исследователи из Гарварда пишут, что с возрастом эти три момента начинают наступать раньше. Это как настенные часы, которые понемногу убегают вперёд. Элена живёт по привычному времени, но её тело уже показывает более позднее, и поэтому сон приходит к ней в 8, а утро в 5.
 
-Сами учёные уточняют, что часы объясняют не всё, потому что в эксперименте с пожилыми людьми они просыпались даже раньше, чем можно было объяснить этим сдвигом. Недостающая часть это то, что ты видел в 3 часа ночи, лёгкий сон. Вместе они довольно хорошо объясняют, что происходит с Эленой.
+Сами учёные уточняют, что часы объясняют не всё, потому что в эксперименте с пожилыми людьми они просыпались даже раньше, чем можно было объяснить этим сдвигом. Недостающая часть появилась в 3 часа ночи, это лёгкий сон. Вместе они довольно хорошо объясняют, что происходит с Эленой.
 
 Если до сих пор ты узнаёшь себя в ней, подпишись на канал, потому что впереди самое любопытное: с каких пор это с ней происходит.
 
@@ -86,14 +86,14 @@ Otros historiadores discuten cuánto se extendía esa forma de dormir, y él mis
 ## 6. Семь утра: свет (около 0:45)
 **ES.** A las 7 sale el sol y Elena abre las cortinas. Investigadores de Harvard midieron cuánta luz recibían a lo largo del día personas sanas, jóvenes y mayores, y los mayores recibían bastante más. Como la luz de la mañana adelanta el reloj y la de la tarde y la noche lo retrasa, los autores piensan que eso puede ayudar a que el reloj de los mayores marque una hora más temprana. Lo plantean como posibilidad, no como algo cerrado.
 
-Lo bueno de esa pista es que habla de algo que sí depende de ella, y de ti. Cuándo sales de casa y cuántas luces dejas prendidas de noche también cuentan.
+Lo bueno de esa pista es que habla de algo que sí depende de cada uno. Cuándo salimos de casa y cuántas luces dejamos prendidas de noche también cuentan.
 
 **RU.** В 7 встаёт солнце, и Элена открывает шторы. Гарвардские исследователи измеряли, сколько света получают в течение дня здоровые люди, молодые и пожилые, и пожилые получали заметно больше. Так как утренний свет сдвигает часы вперёд, а дневной вечерний и ночной откладывает их, авторы думают, что это может помогать тому, что часы пожилых показывают более раннее время. Они предлагают это как возможность, а не как закрытый вопрос.
 
-Хорошо в этой подсказке то, что она про то, что зависит от неё и от тебя. Когда ты выходишь из дома и сколько ламп оставляешь включёнными ночью тоже имеет значение.
+Хорошо в этой подсказке то, что она про то, что зависит от каждого. Когда мы выходим из дома и сколько ламп оставляем включёнными ночью тоже имеет значение.
 
 ## 7. Восемь утра: с каких пор (около 1:40)
-**ES.** A las 8, Elena encuentra en un cajón una foto de cuando tenía 20 años, en una fiesta, a las 2 de la madrugada, y se ríe. Los domingos se levantaba casi a mediodía. Y ahí está lo que te prometí al comienzo. Ese momento, en promedio, fue el punto más tardío de toda su vida.
+**ES.** A las 8, Elena encuentra en un cajón una foto de cuando tenía 20 años, en una fiesta, a las 2 de la madrugada, y se ríe. Los domingos se levantaba casi a mediodía. Y ahí está lo que prometí al comienzo. Ese momento, en promedio, fue el punto más tardío de toda su vida.
 
 Lo descubrió un grupo de investigadores de Múnich, que preguntó a unas 25000 personas a qué hora dormían los días en que podían elegir. Desde la niñez nos vamos acostando cada vez más tarde, hasta llegar a un máximo alrededor de los 20 años. Después el patrón se invierte, y cada año dormimos y despertamos un poquito antes. El cambio fue tan claro que propusieron usarlo como señal de que termina la adolescencia.
 
@@ -110,26 +110,26 @@ Esa encuesta se hizo por internet y sobre todo en países de habla alemana, y ca
 Этот опрос проходил онлайн и в основном в немецкоязычных странах, а у каждой страны свои привычки. И всё же то, что изменение так заметно и случается за много лет до старости, меняет взгляд на то, что с нами происходит. Наши часы десятилетиями двигаются, а мы только сейчас это замечаем.
 
 ## 8. Когда идти к врачу (около 0:55)
-**ES.** Dicho todo esto, hay casos en que despertarse temprano sí merece una consulta, y conviene conocerlos con calma. El Instituto Nacional sobre el Envejecimiento de Estados Unidos recomienda hablar con un médico si llevas dos o tres semanas cansado y sin poder hacer tus actividades de siempre. También conviene contarlo cuando los despertares tempranos vienen acompañados de tristeza o falta de ganas que se alargan por semanas, porque las revisiones médicas describen que despertarse muy temprano puede acompañar a la depresión. Y si roncas fuerte y te levantas sin sentirte descansado, vale la pena revisar que no haya apnea del sueño.
+**ES.** Dicho todo esto, hay casos en que despertarse temprano sí merece una consulta, y conviene conocerlos con calma. El Instituto Nacional sobre el Envejecimiento de Estados Unidos recomienda hablar con un médico cuando una persona lleva dos o tres semanas cansada y sin poder hacer sus actividades de siempre. También conviene contarlo cuando los despertares tempranos vienen acompañados de tristeza o falta de ganas que se alargan por semanas, porque las revisiones médicas describen que despertarse muy temprano puede acompañar a la depresión. Y quien ronca fuerte y se levanta sin sentirse descansado debería revisar que no haya apnea del sueño.
 
-La señal que más cuenta es cómo te sientes durante el día. Elena se siente bien, activa y con energía, así que lo suyo es solo eso, un reloj adelantado.
+La señal que más cuenta es cómo se siente la persona durante el día. Elena se siente bien, activa y con energía, así que lo suyo es solo eso, un reloj adelantado.
 
-**RU.** Сказав всё это, есть случаи, когда раннее пробуждение стоит обсудить с врачом, и о них полезно знать спокойно. Национальный институт по проблемам старения в США советует поговорить с врачом, если ты две-три недели устал и не можешь заниматься привычными делами. Стоит рассказать и тогда, когда ранние пробуждения сопровождаются грустью или отсутствием желания чего-либо, которые тянутся неделями, потому что медицинские обзоры описывают, что очень раннее пробуждение может сопровождать депрессию. И если ты громко храпишь и встаёшь неотдохнувшим, стоит проверить, нет ли апноэ сна.
+**RU.** Сказав всё это, есть случаи, когда раннее пробуждение стоит обсудить с врачом, и о них полезно знать спокойно. Национальный институт по проблемам старения в США советует поговорить с врачом, когда человек две-три недели устал и не может заниматься привычными делами. Стоит рассказать и тогда, когда ранние пробуждения сопровождаются грустью или отсутствием желания чего-либо, которые тянутся неделями, потому что медицинские обзоры описывают, что очень раннее пробуждение может сопровождать депрессию. А тому, кто громко храпит и встаёт неотдохнувшим, стоит проверить, нет ли апноэ сна.
 
-Главный признак это то, как ты чувствуешь себя днём. Элена чувствует себя хорошо, активна и полна сил, так что у неё это просто смещённые вперёд часы.
+Главный признак это то, как человек чувствует себя днём. Элена чувствует себя хорошо, активна и полна сил, так что у неё это просто смещённые вперёд часы.
 
 ## 9. Что делать и конец (около 1:05)
-**ES.** Si tu reloj ya se corrió, hay unas pocas cosas razonables que sugiere el mismo instituto. Bajar las luces por la noche, mantener el cuarto fresco y silencioso, y hacer ejercicio con regularidad, aunque no en las tres horas previas a acostarte. Nada de eso va a frenar el paso de los años, pero ayuda a que la noche sea más cómoda.
+**ES.** Cuando el reloj ya se corrió, hay unas pocas cosas razonables que sugiere el mismo instituto. Bajar las luces por la noche, mantener el cuarto fresco y silencioso, y hacer ejercicio con regularidad, aunque no en las tres horas previas a acostarte. Nada de eso va a frenar el paso de los años, pero ayuda a que la noche sea más cómoda.
 
-Elena guarda la foto en el cajón y se sirve otro café. A mí también me parece que esas primeras horas tienen algo que el resto del día no tiene. Hay una casa quieta, nadie que te pida nada y un café sin apuro. Muchas veces el mejor rato del día es justo el que parecía un castigo.
+Elena guarda la foto en el cajón y se sirve otro café. A mí también me parece que esas primeras horas tienen algo que el resto del día no tiene. Hay una casa quieta, nadie que pida nada y un café sin apuro. Muchas veces el mejor rato del día es justo el que parecía un castigo.
 
-Así que la próxima vez que abras los ojos a las 5 de la mañana, puedes pensar que no te falló nada. Tu reloj viene corriéndose hacia la mañana desde que tenías 20 años y te dejó en una hora tranquila. Cuéntame en los comentarios a qué hora se despierta tu cuerpo sin alarma y qué haces con ese rato, el café, una caminata, no hacer nada. Si este video te ayudó a entender algo de ti o de alguien que quieres, tus padres, tus abuelos, tu pareja, un amigo, suscríbete al canal y dale like. Nos vemos en el próximo.
+Así que la próxima vez que abras los ojos a las 5 de la mañana, puedes pensar que no te falló nada. Ese reloj viene corriéndose hacia la mañana desde los 20 años y los dejó en una hora tranquila. Cuéntame en los comentarios a qué hora se despierta tu cuerpo sin alarma y qué haces con ese rato, el café, una caminata, no hacer nada. Si este video te ayudó a entender algo de ti o de alguien que quieres, tus padres, tus abuelos, tu pareja, un amigo, suscríbete al canal y dale like. Nos vemos en el próximo.
 
-**RU.** Если твои часы уже сместились, есть несколько разумных вещей, которые советует тот же институт. Приглушать свет вечером, держать комнату прохладной и тихой, регулярно заниматься физическими упражнениями, но не в последние три часа перед сном. Ничто из этого не остановит ход лет, но помогает сделать ночь комфортнее.
+**RU.** Когда часы уже сместились, есть несколько разумных вещей, которые советует тот же институт. Приглушать свет вечером, держать комнату прохладной и тихой, регулярно заниматься физическими упражнениями, но не в последние три часа перед сном. Ничто из этого не остановит ход лет, но помогает сделать ночь комфортнее.
 
 Элена убирает фото в ящик и наливает ещё кофе. Мне тоже кажется, что в этих первых часах есть то, чего нет у остального дня. Тихий дом, никто ни о чём не просит и кофе без спешки. Часто лучшее время дня именно то, которое казалось наказанием.
 
-Так что в следующий раз, когда ты откроешь глаза в 5 утра, можешь подумать, что с тобой ничего не случилось. Твои часы движутся к утру с тех пор, как тебе было 20, и привели тебя в спокойный час. Расскажи в комментариях, во сколько просыпается твоё тело без будильника и что ты делаешь в это время: кофе, прогулка, ничего. Если это видео помогло тебе понять что-то о себе или о ком-то, кого ты любишь, о родителях, бабушках и дедушках, партнёре, друге, подпишись на канал и поставь лайк. До встречи в следующем видео.
+Так что в следующий раз, когда ты откроешь глаза в 5 утра, можешь подумать, что с тобой ничего не случилось. Эти часы движутся к утру с 20 лет и привели нас в спокойный час. Расскажи в комментариях, во сколько просыпается твоё тело без будильника и что ты делаешь в это время: кофе, прогулка, ничего. Если это видео помогло тебе понять что-то о себе или о ком-то, кого ты любишь, о родителях, бабушках и дедушках, партнёре, друге, подпишись на канал и поставь лайк. До встречи в следующем видео.
 
 ---
 
