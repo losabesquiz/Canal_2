@@ -117,3 +117,6 @@
 - Концовка не одинаковая: разные в каждом ролике, записывается в колонку «Конец» реестра.
 - Хук + обещание, затем материал к 1:00 (не позже 1:30).
 - Глав может быть больше 12, число разное.
+
+## Название канала 2: проверка (2 дек)
+Через поиск YouTube по каналам: заняты или сильно забиты «Por Qué Lo Hacemos / Hacemos Eso» (около 15 каналов), «Sin Darnos Cuenta», «Detrás de lo Cotidiano» (12), «Mente en Casa», «Cosas de la Mente», «El Porqué de Cada Día». Слабо заняты: «Mientras Se Enfría el Café» (3 пустых канала), «La Sobremesa de la Mente» (точного названия нет; рядом «De Sobremesa» с интервью). Кандидаты: «La Sobremesa de la Mente» (главный), «Mientras Se Enfría el Café». Решение за Асель. Адрес @ не проверен.
