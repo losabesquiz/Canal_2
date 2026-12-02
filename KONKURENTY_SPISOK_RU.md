@@ -1,35 +1,6 @@
-# Конкуренты: список по твоему фильтру (2 декабря)
+# Конкуренты: список по твоему фильтру (2 декабря, версия 2: до 10k подписчиков)
 
-Фильтр: канал монетизирован, без лица в кадре (ИИ-голос, рисованное, стоки), в последние 2 недели выложено видео (с 18 ноября), до 60k подписчиков, ролик от 100k просмотров и от 10 минут, испанский язык. Из 106 каналов-кандидатов подошли 19 каналов и 35 роликов в этой выборке. Не все каналы нишевые, часть про здоровье 60+ (для нас справочно).
-
-Столбцы: просмотры, подписчики канала, длина, дата выхода, ссылка. Название дословно, затем перевод.
-
-## De entonces a hoy Documental  (15,300 подписчиков, стиль: ai_video)
-Канал: https://www.youtube.com/channel/UC7CSSLTIe_lUa-zAPOSV--A
-
-- 2,926,698 просмотров, 15 мин, 2026-09-02, https://www.youtube.com/watch?v=-8RoNC90alU
-  ES: Por qué una hora tiene 60 minutos? La increíble historia de cómo aprendimos a medir el tiempo
-  RU: Почему в часе 60 минут? Невероятная история о том, как мы научились измерять время
-
-## Pecas Explica  (36,100 подписчиков, стиль: 2d_animation)
-Канал: https://www.youtube.com/channel/UCh0CBgDE49V88YG61HcTlBg
-
-- 1,762,426 просмотров, 15 мин, 2026-08-14, https://www.youtube.com/watch?v=PanXWSE7EYg
-  ES: Cada Paradoja Famosa Explicada en 15 Minutos
-  RU: Каждый знаменитый парадокс, объяснённый за 15 минут
-- 1,212,367 просмотров, 19 мин, 2026-07-28, https://www.youtube.com/watch?v=c_DjkDNnMIw
-  ES: Fallos del Sueño que TU Cerebro Comete Sin que lo Sepas
-  RU: Сбои сна, которые ТВОЙ мозг делает без твоего ведома
-
-## Mente Descubierta  (25,800 подписчиков, стиль: ai_images)
-Канал: https://www.youtube.com/channel/UC2i8tWsKCwiaS5IgULIFhkQ
-
-- 1,240,927 просмотров, 22 мин, 2026-03-28, https://www.youtube.com/watch?v=nN4Gfhkd9pY
-  ES: 10 Hábitos Que Pueden Indicar Autismo en Adultos (Y Casi Nadie Lo Sabe)
-  RU: 10 привычек, которые могут указывать на аутизм у взрослых (и почти никто этого не знает)
-- 562,292 просмотров, 15 мин, 2026-06-03, https://www.youtube.com/watch?v=j7FyV1ksjlc
-  ES: 10 Señales de que Tienes una Inteligencia Extraordinaria Y No Lo Sabías
-  RU: 10 признаков исключительного интеллекта, о котором ты не знал
+Фильтр: канал монетизирован, без лица (ИИ-голос, рисованное, стоки), выкладывал за последние 2 недели (с 18 ноября), ДО 10 000 подписчиков (приоритет до 2 000 помечен звёздочкой), ролик от 50k просмотров и от 10 минут, испанский. Из 106 каналов подошли 14 каналов и 26 роликов. Часть каналов про здоровье 60+ (для нас справочно).
 
 ## Claridad Mental  (3,870 подписчиков, стиль: не размечен)
 Канал: https://www.youtube.com/channel/UC6WqLztj1Tp8pmiyIRFMSrw
@@ -73,7 +44,7 @@
   ES: ¿Cuál Es El Verdadero Secreto De Las Personas Que Mantienen Su Casa Impecable Todos Los Días?
   RU: В чём настоящий секрет людей, у которых дом безупречен каждый день?
 
-## Reloj De Arena  (1,950 подписчиков, стиль: ai_avatar)
+## Reloj De Arena *  (1,950 подписчиков, стиль: ai_avatar)
 Канал: https://www.youtube.com/channel/UCxdv9iJ3RHWfaj8HrzZH4CQ
 
 - 692,828 просмотров, 10 мин, 2026-03-22, https://www.youtube.com/watch?v=GC5qFzQm7X8
@@ -93,29 +64,12 @@
   ES: La PSICOLOGIA de las personas que MANTIENEN su casa ordenada y LIMPIA
   RU: ПСИХОЛОГИЯ людей, которые ПОДДЕРЖИВАЮТ в доме порядок и чистоту
 
-## Psicología Inteligente  (27,400 подписчиков, стиль: 2d_animation)
-Канал: https://www.youtube.com/channel/UC_qMBcqVMpQ3B8nAymCji1Q
-
-- 555,939 просмотров, 22 мин, 2026-09-21, https://www.youtube.com/watch?v=gXr-Qu3Mj_8
-  ES: Levantar pesas NO es lo que desarrolla músculo después de los 60 años (haz esto en su lugar)
-  RU: Подъём штанги НЕ то, что растит мышцы после 60 лет (делай вот это)
-
-## Jubilarte  (1,060 подписчиков, стиль: не размечен)
+## Jubilarte *  (1,060 подписчиков, стиль: не размечен)
 Канал: https://www.youtube.com/channel/UCtmIjeYtwt9beY94aJiP1Zg
 
 - 442,236 просмотров, 18 мин, 2026-10-13, https://www.youtube.com/watch?v=SpBUPfgkmG0
   ES: Por Qué Muchas Parejas Mayores Duermen Separadas (y No Es Falta de Amor)
   RU: Почему многие пожилые пары спят раздельно (и это не отсутствие любви)
-
-## El Simple Sabio  (11,600 подписчиков, стиль: 2d_animation)
-Канал: https://www.youtube.com/channel/UCeBYKPhzsKCuLYzzQOej_cQ
-
-- 408,365 просмотров, 15 мин, 2026-08-15, https://www.youtube.com/watch?v=s8xuD0txDj8
-  ES: ¿Para qué sirve el pequeño AGUJERO junto a la cámara del celular? | IPHONE | SAMSUNG | XIAOMI
-  RU: Для чего маленькое ОТВЕРСТИЕ рядом с камерой телефона? | IPHONE | SAMSUNG | XIAOMI
-- 116,896 просмотров, 14 мин, 2026-08-14, https://www.youtube.com/watch?v=iv8hqGp4BgA
-  ES: ¿Por qué las mochilas tienen esa pequeña ASA arriba? | Tiene 3 propósitos que no conocías
-  RU: Почему у рюкзаков наверху маленькая петля? | У неё 3 назначения, о которых ты не знал
 
 ## Psicología en Todo  (4,059 подписчиков, стиль: ai_images)
 Канал: https://www.youtube.com/channel/UCUpR1pSUC-1TiQu7PR3QRaw
@@ -124,17 +78,7 @@
   ES: 5 Hábitos que Tienen las Personas con Baja Inteligencia | Según La  Psicología
   RU: 5 привычек людей с низким интеллектом | по психологии
 
-## Curiosamente Graficado  (39,600 подписчиков, стиль: 2d_animation)
-Канал: https://www.youtube.com/channel/UC7P9gOh0F5HC1BN0I9ZxEXQ
-
-- 359,554 просмотров, 13 мин, 2026-06-26, https://www.youtube.com/watch?v=8Q3-vn8pXOE
-  ES: ¿Cómo los Humanos Antiguos Crearon a los Cerdos por Accidente?
-  RU: Как древние люди случайно создали свиней?
-- 143,834 просмотров, 11 мин, 2026-07-01, https://www.youtube.com/watch?v=o9IKVzFJnmg
-  ES: ¿Por Qué los Animales Salvajes les Piden Ayuda a los Humanos?
-  RU: Почему дикие животные просят людей о помощи?
-
-## Píntalo Fácil  (1,980 подписчиков, стиль: 2d_animation)
+## Píntalo Fácil *  (1,980 подписчиков, стиль: 2d_animation)
 Канал: https://www.youtube.com/channel/UC6eE9mkJktQaYsyCT-6gCUA
 
 - 308,365 просмотров, 18 мин, 2026-07-13, https://www.youtube.com/watch?v=l1Qwklrqab0
@@ -170,6 +114,13 @@
 - 230,497 просмотров, 24 мин, 2026-09-14, https://www.youtube.com/watch?v=KwAphxiuF4g
   ES: ¡NO al corte de "abuela"! 5 cortes que te quitan 10 años después de los 60
   RU: НЕТ стрижке «бабушки»! 5 стрижек, которые добавляют 10 лет после 60
+
+## Linea de Campo  (5,240 подписчиков, стиль: не размечен)
+Канал: https://www.youtube.com/channel/UCaUOAboYMaSnGcujawdAh4w
+
+- 226,956 просмотров, 37 мин, 2026-11-04, https://www.youtube.com/watch?v=znP_2Nx7EdA
+  ES: Apagas la luz. ¿A dónde se fueron los fotones?
+  RU: Выключаешь свет. Куда делись фотоны?
 
 ## Mente Atómica  (2,840 подписчиков, стиль: не размечен)
 Канал: https://www.youtube.com/channel/UC6U_9xD66lzGMj6pAl9WLWw
