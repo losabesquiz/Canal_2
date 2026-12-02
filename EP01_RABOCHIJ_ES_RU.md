@@ -12,19 +12,19 @@
 - **Заход:** сцена 5 утра, второе лицо, без героя. Следующий выпуск не открываем такой сценой.
 - **Рамка:** линия жизни. Сегодняшняя ночь, потом что внутри (сон, часы, свет), потом история, потом «а в 20 лет ты…», потом что делать.
 - **Главный ответ (около 70%):** пик «совы» у человека около 20 лет, потом часы идут к утру. Сцена воскресенья в 20 лет делает это ощутимым.
-- **Подтверждение обещания названия по ходу:** главы 1, 4 и 8 разными словами возвращают к «это не обязательно бессонница». Формулы «не X, а Y» в концах глав нет.
-- **Виды материала:** картинка из жизни (1), сравнение сна (2), «сон на диване в 8 вечера» (3), арифметика ночи (4), история (5), необычный факт про свет (6), воскресенье в 20 лет и большой опрос (7), советы института здоровья (8–9).
+- **Подтверждение обещания названия по ходу:** главы 1, 2 и 8 разными словами возвращают к «это не обязательно бессонница». Формулы «не X, а Y» в концах глав нет.
+- **Виды материала:** картинка из жизни (1), сравнение сна (4), «сон на диване в 8 вечера» (3), арифметика ночи (2), история (5), необычный факт про свет (6), воскресенье в 20 лет и большой опрос (7), советы института здоровья (8–9).
 - **Рассказчик:** автор рассуждает вслух, на «ты», с лёгкой иронией без насмешки. **Жанр:** публицистический. **Тон:** тёплый.
-- **Подписка:** первая в конце главы 2 (около 2:40), вторая в конце.
+- **Подписка:** первая в конце главы 3 (около 3:30), вторая в конце.
 - **Ограничения исследований** названы простыми словами в главах 1, 3, 5, 6, 7.
 - **Длина:** около 10 минут. Проверенного материала по теме хватает на столько, не растягивал водой.
 
 ## Логика глав (что отвечает, какой вопрос оставляет)
 0. Вступление: сцена и обещание «расскажу, когда началось». Вопрос: почему?
 1. Ты не один: цифра в картинке. Вопрос: почему так происходит?
-2. Сон стал легче: причина 1. Вопрос: а почему тянет спать так рано?
-3. Часы убежали вперёд: причина 2 с оговоркой. Вопрос: сколько же ты на самом деле спишь?
-4. Арифметика ночи: «мало сплю» часто неверно. Вопрос: может, так спали всегда?
+2. Арифметика ночи: может, ты уже выспался. Вопрос: тогда почему ты ложишься так рано?
+3. Часы убежали вперёд: причина 1 с оговоркой. Вопрос: чего не хватает, чтобы объяснить пробуждение?
+4. Сон стал легче: причина 2, недостающая часть. Вопрос: может, так спали всегда?
 5. Правило с датой: сон одним куском молод. Вопрос: что ещё двигает часы?
 6. Свет: возможная причина, которая зависит от тебя. Вопрос: когда же всё началось?
 7. Главный ответ: в 20 лет. Вопрос: а когда нужно к врачу?
@@ -51,44 +51,36 @@ Esos estudios no cubren todos los países, y en cada lugar la luz y los horarios
 
 Эти исследования охватывают не все страны, в каждом месте свой свет и свои часы, но то, что они показывают, узнает почти любой. Мне кажется важным сказать это в самом начале, потому что многие тащат на себе вину за плохой сон, как будто это личный недостаток.
 
-## 2. Сон стал легче (около 1:00)
-**ES.** La primera razón está en el propio sueño. Investigadores de Stanford reunieron decenas de estudios con personas de todas las edades, desde niños hasta gente de más de cien años, y vieron que con los años crece el tiempo que pasamos despiertos una vez que nos dormimos. Y los de Harvard agregan que el sueño profundo, el más difícil de interrumpir, ocupa cada vez menos espacio en la noche.
+## 2. Арифметика ночи (около 0:50)
+**ES.** Para quitarte parte de esa culpa, empecemos por una cuenta que casi nadie hace a las 5 de la mañana. Si ayer te acostaste a las 9 y ahora son las 5, ya dormiste ocho horas. Si fue a las 10, siete. Los institutos de salud de Estados Unidos dicen que las personas mayores necesitan casi lo mismo que cualquier adulto, entre 7 y 9 horas. O sea que muchas veces tu cuerpo no se despertó antes de tiempo, simplemente ya cumplió con la noche.
 
-Piensa en un ruido a las 3 de la madrugada, un auto que pasa o el gato tirando algo en la cocina. A los 25 ni lo escuchabas. Hoy te abre los ojos. No hace falta que tengas el oído de un murciélago, la diferencia está en que la noche ahora tiene menos sueño profundo y más sueño liviano, ese que se rompe con casi cualquier cosa.
+Entonces la pregunta cambia. Por qué te acuestas tan temprano, si hace unos años ver una película más a las 11 era lo más normal del mundo y ahora a las 8 te quedas dormido en el sofá con la tele prendida.
 
-Y cuando ya dormiste buena parte de la noche, lo que queda es justo ese sueño liviano, por eso a esa hora cuesta tanto volver a dormirse.
+**RU.** Чтобы снять с тебя часть этой вины, начнём с подсчёта, который почти никто не делает в 5 утра. Если вчера ты лёг в 9, а сейчас 5, ты уже проспал восемь часов. Если лёг в 10, то семь. Институты здоровья США говорят, что пожилым людям нужно почти столько же сна, сколько любому взрослому, от 7 до 9 часов. То есть часто твоё тело проснулось не раньше времени, оно просто выполнило ночную норму.
 
-Si hasta aquí el video te está sirviendo, suscríbete al canal para no perderte los que vienen.
+Тогда вопрос меняется. Почему ты так рано ложишься, если несколько лет назад посмотреть ещё один фильм в 11 было самым обычным делом, а теперь в 8 ты засыпаешь на диване с включённым телевизором.
 
-**RU.** Первая причина в самом сне. Исследователи из Стэнфорда собрали десятки исследований с людьми всех возрастов, от детей до людей старше ста лет, и увидели, что с годами растёт время, которое мы бодрствуем после того, как уже заснули. А гарвардские добавляют, что глубокого сна, который труднее всего прервать, в ночи становится всё меньше.
+## 3. Часы убежали вперёд (около 1:00)
+**ES.** La respuesta es un reloj que llevamos por dentro y que con los años se va adelantando. Ese reloj decide cuándo baja la temperatura del cuerpo, cuándo aparece la melatonina, la hormona que avisa que es de noche, y cuándo sube el cortisol, que nos prepara para el día. Los investigadores de Harvard que revisaron el tema cuentan que, con la edad, esos tres momentos empiezan a llegar más temprano. Es como un reloj de pared que se fue adelantando de a poquito. Tú sigues viviendo con la hora de siempre, pero tu cuerpo ya marca una más avanzada, y por eso el sueño te llega a las 8 y la mañana te llega a las 5.
 
-Подумай о звуке в 3 часа ночи: проехала машина или кот что-то уронил на кухне. В 25 лет ты его даже не слышал. Сейчас он открывает тебе глаза. Не нужно иметь слух летучей мыши, разница в том, что в ночи теперь меньше глубокого сна и больше лёгкого, который ломается почти от чего угодно.
+Los propios científicos aclaran que el reloj no lo explica todo. En un experimento con personas mayores se vio que se despertaban incluso antes de lo que ese adelanto podía justificar. Así que falta una pieza.
 
-А когда большая часть ночи уже проспана, остаётся как раз этот лёгкий сон, поэтому в этот час так трудно заснуть снова.
+Y si hasta aquí te vas reconociendo, suscríbete al canal, porque lo que sigue explica justo esa pieza que falta.
 
-Если до этого места видео тебе полезно, подпишись на канал, чтобы не потерять следующие.
+**RU.** Ответ в часах, которые мы носим внутри и которые с годами убегают вперёд. Эти часы решают, когда падает температура тела, когда появляется мелатонин, гормон, сообщающий, что наступила ночь, и когда растёт кортизол, готовящий нас ко дню. Гарвардские исследователи, изучавшие тему, пишут, что с возрастом эти три момента начинают наступать раньше. Это как настенные часы, которые понемногу убегают вперёд. Ты живёшь по привычному времени, но твоё тело уже показывает более позднее, и поэтому сон приходит к тебе в 8, а утро приходит в 5.
 
-## 3. Часы убежали вперёд (около 1:05)
-**ES.** La segunda razón es un reloj que llevamos por dentro y que con los años se va adelantando. Ese reloj decide cuándo baja la temperatura del cuerpo, cuándo aparece la melatonina, la hormona que avisa que es de noche, y cuándo sube el cortisol, que nos prepara para el día. Los mismos investigadores de Harvard cuentan que, con la edad, esos tres momentos empiezan a llegar más temprano.
+Сами учёные уточняют, что часы объясняют не всё. В эксперименте с пожилыми людьми они просыпались даже раньше, чем можно было объяснить этим сдвигом. Значит, не хватает ещё одной части.
 
-Eso explica algo que quizás ya notaste. Antes llegabas a las 11 de la noche con ganas de ver una película más. Ahora a las 8 ya estás dormido en el sofá con la tele prendida, y a las 5 despiertas con la sensación de que la noche ya terminó. Tu cuerpo vive unas horas adelantado respecto al resto de la casa.
+И если до сих пор ты узнаёшь себя, подпишись на канал, потому что дальше как раз объясняется эта недостающая часть.
 
-Los propios científicos aclaran que el reloj no lo explica todo. En un experimento con personas mayores se vio que se despertaban incluso antes de lo que ese adelanto podía justificar, así que todavía quedan piezas por entender.
+## 4. Сон стал легче (около 1:00)
+**ES.** Esa pieza está en el propio sueño. Investigadores de Stanford reunieron decenas de estudios con personas de todas las edades, desde niños hasta gente de más de cien años, y vieron que con los años crece el tiempo que pasamos despiertos después de habernos dormido. Los de Harvard agregan que el sueño profundo, el más difícil de interrumpir, ocupa cada vez menos espacio en la noche.
 
-**RU.** Вторая причина это часы, которые мы носим внутри и которые с годами убегают вперёд. Эти часы решают, когда падает температура тела, когда появляется мелатонин, гормон, сообщающий, что наступила ночь, и когда растёт кортизол, готовящий нас ко дню. Те же гарвардские исследователи пишут, что с возрастом эти три момента начинают наступать раньше.
+Piensa en un ruido a las 3 de la madrugada, un auto que pasa o el gato tirando algo en la cocina. A los 25 ni lo escuchabas. Hoy te abre los ojos porque tu noche tiene menos sueño profundo y más sueño liviano, ese que se rompe con casi cualquier cosa. Y hacia el final de la noche, cuando ya dormiste buena parte de lo que necesitabas, casi todo lo que queda es sueño liviano. Por eso a las 5 cualquier cosa basta para que abras los ojos y ya no puedas volver a dormirte.
 
-Это объясняет то, что ты, возможно, уже заметил. Раньше ты в 11 вечера хотел посмотреть ещё один фильм. Теперь в 8 уже спишь на диване с включённым телевизором, а в 5 просыпаешься с ощущением, что ночь закончилась. Твоё тело живёт на несколько часов впереди остального дома.
+**RU.** Эта часть в самом сне. Исследователи из Стэнфорда собрали десятки исследований с людьми всех возрастов, от детей до людей старше ста лет, и увидели, что с годами растёт время, которое мы бодрствуем после того, как уже заснули. Гарвардские добавляют, что глубокого сна, который труднее всего прервать, в ночи становится всё меньше.
 
-Сами учёные уточняют, что часы объясняют не всё. В эксперименте с пожилыми людьми они просыпались даже раньше, чем можно было объяснить этим сдвигом, так что ещё остаются части головоломки, которые предстоит понять.
-
-## 4. Арифметика ночи (около 0:40)
-**ES.** Hagamos una cuenta que casi nadie hace a las 5 de la mañana. Si te dormiste a las 10, llevas siete horas durmiendo, y si te acostaste a las 9, ya son ocho. Los institutos de salud de Estados Unidos dicen que las personas mayores necesitan casi lo mismo que cualquier adulto, entre 7 y 9 horas.
-
-O sea que muchas veces el sueño no falta, la noche simplemente empezó antes y termina antes. Solemos fijarnos en la hora en que abrimos los ojos y olvidamos la hora en que nos fuimos a la cama.
-
-**RU.** Сделаем подсчёт, который почти никто не делает в 5 утра. Если ты заснул в 10, ты уже спишь семь часов, а если лёг в 9, то уже восемь. Институты здоровья США говорят, что пожилым людям нужно почти столько же сна, сколько любому взрослому, от 7 до 9 часов.
-
-То есть часто сна не хватает, ночь просто началась раньше и раньше заканчивается. Мы обычно смотрим на час, когда открыли глаза, и забываем про час, когда легли.
+Подумай о звуке в 3 часа ночи: проехала машина или кот что-то уронил на кухне. В 25 лет ты его даже не слышал. Сейчас он открывает тебе глаза, потому что в твоей ночи меньше глубокого сна и больше лёгкого, который ломается почти от чего угодно. А к концу ночи, когда ты уже проспал большую часть нужного, почти всё, что остаётся, это лёгкий сон. Поэтому в 5 утра хватает чего угодно, чтобы ты открыл глаза и уже не смог заснуть снова.
 
 ## 5. Правило с датой (около 1:15)
 **ES.** Si todo esto te parece una molestia de la vida moderna, imagina cómo dormía la gente antes de que existiera la luz eléctrica. Un historiador de la Universidad Virginia Tech, que pasó años leyendo diarios, textos médicos y registros de tribunales de Europa occidental, encontró cientos de menciones a algo llamado primer sueño y segundo sueño. La gente dormía unas horas, se despertaba hacia la medianoche y pasaba un rato despierta rezando, conversando o simplemente pensando antes de volver a dormirse.
