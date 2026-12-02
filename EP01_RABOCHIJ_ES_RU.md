@@ -36,67 +36,59 @@
 ## 0. Вступление (около 0:55)
 **ES.** Son las 5 de la mañana y Elena abre los ojos. Afuera todavía es de noche. Nadie la llamó, no sonó ninguna alarma y no hay nada que la preocupe, pero ya está despierta, mirando el techo, con la certeza de que no va a volver a dormirse. Tiene 58 años, y hace unos años dormía hasta las 7 sin enterarse de nada.
 
-Elena se hace las preguntas que se haría cualquiera. Será el estrés, será el café de la tarde, será que ya empezó el insomnio, será que algo anda mal con ella. Hoy vamos a revisar qué le pasa a su cuerpo, hora por hora, y al final te cuento algo que ella tampoco sabe, y es desde cuándo le está pasando. Te adelanto que es mucho antes de lo que imagina.
+Elena se hace las preguntas que se haría cualquiera. Será el estrés, será el café de la tarde, será que ya empezó el insomnio, será que algo anda mal con ella. Hoy vamos a recorrer su mañana hora por hora, y al final te voy a contar desde cuándo le pasa esto, porque es mucho antes de lo que ella cree.
 
 **RU.** Пять утра, и Элена открывает глаза. На улице ещё ночь. Ей никто не звонил, будильник не звонил, ничто её не тревожит, но она уже не спит, смотрит в потолок и точно знает, что не заснёт снова. Ей 58 лет, и ещё несколько лет назад она спала до семи и ничего не замечала.
 
-Элена задаёт себе вопросы, которые задал бы любой. Может, стресс, может, кофе днём, может, это уже бессонница, может, с ней что-то не так. Сегодня мы по часам разберём, что происходит с её телом, а в конце я расскажу то, чего она сама не знает: с каких пор это с ней происходит. Скажу заранее, что намного раньше, чем она думает.
+Элена задаёт себе вопросы, которые задал бы любой. Может, стресс, может, кофе днём, может, это уже бессонница, может, с ней что-то не так. Сегодня мы пройдём её утро по часам, а в конце я расскажу, с каких пор это с ней происходит, потому что это намного раньше, чем она думает.
 
-## 1. Три часа ночи (около 0:55)
+## 1. Три часа ночи (около 0:50)
 **ES.** Todo empezó dos horas antes, aunque Elena no lo recuerda. A las 3 de la madrugada pasó un auto por la calle y el gato tiró algo en la cocina. Elena abrió los ojos un instante, se dio vuelta y volvió a dormirse. A los 25 años ese ruido ni lo habría escuchado.
 
-Esto tiene una explicación. Investigadores de Stanford reunieron decenas de estudios con personas de todas las edades, desde niños hasta gente de más de cien años, y vieron que con los años crece el tiempo que pasamos despiertos después de habernos dormido. Los investigadores de Harvard que revisaron el tema agregan que el sueño profundo, el más difícil de interrumpir, ocupa cada vez menos espacio en la noche. La noche de Elena tiene menos capas gruesas de sueño y más capas finas, de esas que se rompen con casi cualquier cosa.
+Investigadores de Stanford juntaron 65 estudios con personas de entre 5 y 102 años y vieron que, con la edad, crece el tiempo que pasamos despiertos después de habernos dormido. Investigadores de Harvard agregan que el sueño profundo, el más difícil de interrumpir, ocupa cada vez menos espacio en la noche. La noche de Elena tiene menos capas gruesas de sueño y más capas finas, de esas que se rompen con casi cualquier cosa.
 
 **RU.** Всё началось двумя часами раньше, хотя Элена этого не помнит. В 3 часа ночи по улице проехала машина, а кот что-то уронил на кухне. Элена на миг открыла глаза, перевернулась и снова заснула. В 25 лет она бы этот звук даже не услышала.
 
-Этому есть объяснение. Исследователи из Стэнфорда собрали десятки исследований с людьми всех возрастов, от детей до людей старше ста лет, и увидели, что с годами растёт время, которое мы бодрствуем после того, как уже заснули. Гарвардские исследователи, изучавшие тему, добавляют, что глубокого сна, который труднее всего прервать, в ночи становится всё меньше. В ночи Элены меньше толстых слоёв сна и больше тонких, которые рвутся почти от чего угодно.
+Исследователи из Стэнфорда собрали 65 исследований с людьми от 5 до 102 лет и увидели, что с возрастом растёт время, которое мы бодрствуем после того, как уже заснули. Исследователи из Гарварда добавляют, что глубокого сна, который труднее всего прервать, в ночи становится всё меньше. В ночи Элены меньше толстых слоёв сна и больше тонких, которые рвутся почти от чего угодно.
 
-## 2. Пять утра: подсчёт (около 0:45)
-**ES.** A las 5, Elena ya no vuelve a dormirse, y lo primero que piensa es que durmió poco. Hagamos la cuenta que ella no hace. Anoche se acostó a las 9, y entre las 9 y las 5 hay ocho horas. Los institutos de salud de Estados Unidos dicen que las personas mayores necesitan casi lo mismo que cualquier adulto, entre 7 y 9 horas. Elena no durmió poco, se despertó apenas terminó su noche.
+## 2. Пять утра: подсчёт (около 0:35)
+**ES.** A las 5, Elena ya no vuelve a dormirse, y lo primero que piensa es que durmió poco. Pero anoche se acostó a las 9, y ahora son las 5, así que ya durmió ocho horas. Los institutos de salud de Estados Unidos dicen que las personas mayores necesitan casi lo mismo que cualquier adulto, entre 7 y 9 horas. Elena no durmió poco, su noche simplemente terminó.
 
-Queda una pregunta. Por qué se acuesta a las 9, ella que hace unos años veía una película más a las 11.
-
-**RU.** В 5 Элена больше не засыпает, и первое, что она думает, что мало спала. Сделаем подсчёт, который она не делает. Вчера она легла в 9, а между 9 и 5 восемь часов. Институты здоровья США говорят, что пожилым людям нужно почти столько же сна, сколько любому взрослому, от 7 до 9 часов. Элена спала не мало, она проснулась, как только закончилась её ночь.
-
-Остаётся вопрос. Почему она ложится в 9, она, которая несколько лет назад смотрела ещё один фильм в 11.
+**RU.** В 5 Элена больше не засыпает, и первое, что она думает, что мало спала. Но вчера она легла в 9, а сейчас 5, так что она уже проспала восемь часов. Институты здоровья США говорят, что пожилым людям нужно почти столько же сна, сколько любому взрослому, от 7 до 9 часов. Элена спала не мало, её ночь просто закончилась.
 
 ## 3. Часы внутри (около 1:05)
-**ES.** La respuesta está en un reloj que todos llevamos por dentro. Ese reloj decide cuándo baja la temperatura del cuerpo, cuándo aparece la melatonina, la hormona que avisa que es de noche, y cuándo sube el cortisol, que nos prepara para el día. Los investigadores de Harvard cuentan que con la edad esos tres momentos empiezan a llegar más temprano. Es como un reloj de pared que se fue adelantando de a poquito. Elena sigue viviendo con la hora de siempre, pero su cuerpo ya marca una más avanzada, y por eso el sueño le llega a las 8 y la mañana le llega a las 5.
+**ES.** Y a las 9 se acuesta sin esfuerzo, ella que hace unos años veía una película más a las 11. Es que dentro del cuerpo hay un reloj que decide cuándo baja la temperatura, cuándo aparece la melatonina, la hormona que avisa que es de noche, y cuándo sube el cortisol, que nos prepara para el día. Investigadores de Harvard cuentan que con la edad esos tres momentos empiezan a llegar más temprano. Es como un reloj de pared que se fue adelantando de a poquito. Elena sigue viviendo con la hora de siempre, pero su cuerpo ya marca una más avanzada, y por eso el sueño le llega a las 8 y la mañana le llega a las 5.
 
-Los propios científicos aclaran que el reloj no lo explica todo, porque en un experimento con personas mayores se despertaban incluso antes de lo que ese adelanto podía justificar. La pieza que falta es la que viste a las 3 de la madrugada, la del sueño liviano. Las dos cosas juntas explican bastante bien lo que le pasa a Elena.
+Los propios científicos aclaran que el reloj no lo explica todo, porque en un experimento con personas mayores se despertaban incluso antes de lo que ese adelanto podía justificar. La pieza que falta es la que viste a las 3 de la madrugada, el sueño liviano. Juntos explican bastante bien lo que le pasa a Elena.
 
-Si hasta aquí te vas reconociendo en ella, suscríbete al canal, porque falta lo más curioso, que es desde cuándo pasa esto.
+Si hasta aquí te vas reconociendo en ella, suscríbete al canal, porque falta lo más curioso, que es desde cuándo le pasa esto.
 
-**RU.** Ответ в часах, которые мы все носим внутри. Эти часы решают, когда падает температура тела, когда появляется мелатонин, гормон, сообщающий, что наступила ночь, и когда растёт кортизол, готовящий нас ко дню. Гарвардские исследователи пишут, что с возрастом эти три момента начинают наступать раньше. Это как настенные часы, которые понемногу убегают вперёд. Элена живёт по привычному времени, но её тело уже показывает более позднее, и поэтому сон приходит к ней в 8, а утро в 5.
+**RU.** А в 9 она ложится без усилий, она, которая несколько лет назад смотрела ещё один фильм в 11. Дело в том, что внутри тела есть часы, которые решают, когда падает температура, когда появляется мелатонин, гормон, сообщающий, что наступила ночь, и когда растёт кортизол, готовящий нас ко дню. Исследователи из Гарварда пишут, что с возрастом эти три момента начинают наступать раньше. Это как настенные часы, которые понемногу убегают вперёд. Элена живёт по привычному времени, но её тело уже показывает более позднее, и поэтому сон приходит к ней в 8, а утро в 5.
 
-Сами учёные уточняют, что часы объясняют не всё, потому что в эксперименте с пожилыми людьми они просыпались даже раньше, чем можно было объяснить этим сдвигом. Недостающая часть это то, что ты видел в 3 часа ночи, лёгкий сон. Вместе эти два объяснения довольно хорошо объясняют, что происходит с Эленой.
+Сами учёные уточняют, что часы объясняют не всё, потому что в эксперименте с пожилыми людьми они просыпались даже раньше, чем можно было объяснить этим сдвигом. Недостающая часть это то, что ты видел в 3 часа ночи, лёгкий сон. Вместе они довольно хорошо объясняют, что происходит с Эленой.
 
-Если до сих пор ты узнаёшь себя в ней, подпишись на канал, потому что впереди самое любопытное: с каких пор это происходит.
+Если до сих пор ты узнаёшь себя в ней, подпишись на канал, потому что впереди самое любопытное: с каких пор это с ней происходит.
 
-## 4. Шесть утра: вина (около 0:50)
-**ES.** A las 6 Elena ya está en la cocina con su café, y ahí aparece lo que más pesa, la sospecha de que algo anda mal con ella. Conviene decirle lo que dicen los estudios. Los investigadores de Harvard cuentan que más de un tercio de los adultos mayores se despierta demasiado temprano, o le cuesta seguir dormido, varias veces por semana. Si en una cena familiar hay tres personas mayores en la mesa, en promedio una de ellas conoce esa cocina a esa hora.
+## 4. Шесть утра: вина (около 0:40)
+**ES.** A las 6 Elena ya está en la cocina con su café, y ahí aparece lo que más pesa, la sospecha de que algo anda mal con ella. Investigadores de Harvard cuentan que más de un tercio de los adultos mayores se despierta demasiado temprano, o le cuesta seguir dormido, varias veces por semana. Si en una cena familiar hay tres personas mayores en la mesa, en promedio una de ellas conoce esa cocina a esa hora. Elena no es un caso raro, y conviene saberlo, porque mucha gente carga con la culpa de dormir mal, como si fuera un defecto personal.
 
-Esos estudios no cubren todos los países, y en cada lugar la luz y los horarios cambian, pero lo que muestran lo reconoce casi cualquiera. A mí me parece importante decirlo, porque mucha gente carga con la culpa de dormir mal, como si fuera un defecto personal.
-
-**RU.** В 6 Элена уже на кухне с кофе, и тут появляется то, что давит больше всего: подозрение, что с ней что-то не так. Стоит сказать ей то, что говорят исследования. Гарвардские исследователи пишут, что больше трети пожилых людей просыпаются слишком рано или с трудом досыпают, и так бывает несколько раз в неделю. Если за семейным ужином за столом три пожилых человека, в среднем один из них знает эту кухню в этот час.
-
-Эти исследования охватывают не все страны, в каждом месте свой свет и свои часы, но то, что они показывают, узнает почти любой. Мне кажется важным сказать это, потому что многие несут на себе вину за плохой сон, как будто это личный недостаток.
+**RU.** В 6 Элена уже на кухне с кофе, и тут появляется то, что давит больше всего: подозрение, что с ней что-то не так. Исследователи из Гарварда пишут, что больше трети пожилых людей просыпаются слишком рано или с трудом досыпают, и так бывает несколько раз в неделю. Если за семейным ужином за столом три пожилых человека, в среднем один из них знает эту кухню в этот час. Элена не редкий случай, и это стоит знать, потому что многие несут на себе вину за плохой сон, как будто это личный недостаток.
 
 ## 5. Половина седьмого: правило с датой (около 1:10)
 **ES.** Mientras toma el café, Elena piensa que una noche buena es un bloque de ocho horas sin interrupciones. Esa idea es más reciente de lo que parece. Un historiador de la Universidad Virginia Tech, que pasó años leyendo diarios, textos médicos y registros de tribunales de Europa occidental, encontró cientos de menciones a algo llamado primer sueño y segundo sueño. La gente dormía unas horas, se despertaba hacia la medianoche y pasaba un rato despierta rezando, conversando o pensando antes de volver a dormirse.
 
-Otros historiadores discuten cuánto se extendía esa forma de dormir, y él mismo ha respondido a las críticas, así que conviene tomarlo como una idea fuerte pero todavía en debate. Además su investigación es sobre Europa, y cada región tiene su historia. Aun así hace pensar. La regla de las ocho horas seguidas tiene fecha, y no es tan antigua como parece.
+Otros historiadores discuten cuánto se extendía esa forma de dormir, y él mismo ha respondido a las críticas, así que conviene tomarlo como una idea fuerte pero todavía en debate. Esa investigación habla de Europa, y cada región tiene su propia historia. Pero muestra algo importante. La regla de las ocho horas seguidas tiene fecha, y no es tan antigua como parece.
 
 **RU.** Пока Элена пьёт кофе, она думает, что хорошая ночь это блок из восьми часов без перерывов. Эта идея моложе, чем кажется. Историк из университета Вирджиния Тех, который годами читал дневники, медицинские тексты и судебные записи Западной Европы, нашёл сотни упоминаний того, что называлось «первый сон» и «второй сон». Люди спали несколько часов, просыпались ближе к полуночи и некоторое время бодрствовали: молились, разговаривали или думали, а потом снова засыпали.
 
-Другие историки спорят, насколько широко была распространена такая форма сна, и он сам отвечал на критику, так что это стоит воспринимать как сильную идею, но всё ещё предмет спора. К тому же его исследование про Европу, а у каждого региона своя история. И всё же это заставляет задуматься. У правила восьми часов подряд есть дата, и оно не так старо, как кажется.
+Другие историки спорят, насколько широко была распространена такая форма сна, и он сам отвечал на критику, так что это стоит воспринимать как сильную идею, но всё ещё предмет спора. Это исследование про Европу, а у каждого региона своя история. Но оно показывает важное. У правила восьми часов подряд есть дата, и оно не так старо, как кажется.
 
 ## 6. Семь утра: свет (около 0:45)
-**ES.** A las 7 sale el sol y Elena abre las cortinas. Hay una pista curiosa sobre eso. Investigadores de Harvard midieron cuánta luz recibían a lo largo del día personas sanas, jóvenes y mayores, y los mayores recibían bastante más. Como la luz de la mañana adelanta el reloj y la de la tarde y la noche lo retrasa, los autores piensan que eso puede ayudar a que el reloj de los mayores marque una hora más temprana. Lo plantean como posibilidad, no como algo cerrado.
+**ES.** A las 7 sale el sol y Elena abre las cortinas. Investigadores de Harvard midieron cuánta luz recibían a lo largo del día personas sanas, jóvenes y mayores, y los mayores recibían bastante más. Como la luz de la mañana adelanta el reloj y la de la tarde y la noche lo retrasa, los autores piensan que eso puede ayudar a que el reloj de los mayores marque una hora más temprana. Lo plantean como posibilidad, no como algo cerrado.
 
 Lo bueno de esa pista es que habla de algo que sí depende de ella, y de ti. Cuándo sales de casa y cuántas luces dejas prendidas de noche también cuentan.
 
-**RU.** В 7 встаёт солнце, и Элена открывает шторы. Об этом есть любопытная подсказка. Гарвардские исследователи измеряли, сколько света получают в течение дня здоровые люди, молодые и пожилые, и пожилые получали заметно больше. Так как утренний свет сдвигает часы вперёд, а дневной вечерний и ночной откладывает их, авторы думают, что это может помогать тому, что часы пожилых показывают более раннее время. Они предлагают это как возможность, а не как закрытый вопрос.
+**RU.** В 7 встаёт солнце, и Элена открывает шторы. Гарвардские исследователи измеряли, сколько света получают в течение дня здоровые люди, молодые и пожилые, и пожилые получали заметно больше. Так как утренний свет сдвигает часы вперёд, а дневной вечерний и ночной откладывает их, авторы думают, что это может помогать тому, что часы пожилых показывают более раннее время. Они предлагают это как возможность, а не как закрытый вопрос.
 
 Хорошо в этой подсказке то, что она про то, что зависит от неё и от тебя. Когда ты выходишь из дома и сколько ламп оставляешь включёнными ночью тоже имеет значение.
 
@@ -107,7 +99,7 @@ Lo descubrió un grupo de investigadores de Múnich, que preguntó a unas 25000 
 
 Así que lo que le pasa a Elena a las 5 de la mañana es el final de un camino de casi cuarenta años, recorrido despacio y sin avisar. No se rompió nada de golpe.
 
-Es una encuesta por internet, hecha sobre todo en países de habla alemana, y cada persona es distinta. Pero que el cambio aparezca tan claro, y tantos años antes de la vejez, cambia la forma de mirar lo que nos pasa. Nuestro reloj lleva décadas moviéndose y apenas lo estamos notando.
+Esa encuesta se hizo por internet y sobre todo en países de habla alemana, y cada país tiene sus propias costumbres. Aun así, que el cambio aparezca tan marcado, y tantos años antes de la vejez, cambia la forma de mirar lo que nos pasa. Nuestro reloj lleva décadas moviéndose y apenas lo estamos notando.
 
 **RU.** В 8 Элена находит в ящике фото, где ей 20 лет, это вечеринка, 2 часа ночи, и она смеётся. По воскресеньям она вставала почти в полдень. И вот то, что я обещал в начале. Этот момент в среднем был самой поздней точкой всей её жизни.
 
@@ -115,7 +107,7 @@ Es una encuesta por internet, hecha sobre todo en países de habla alemana, y ca
 
 Так что то, что происходит с Эленой в 5 утра, это конец пути почти в сорок лет, пройденного медленно и без предупреждения. Ничего не сломалось сразу.
 
-Это онлайн-опрос, проведённый в основном в немецкоязычных странах, и каждый человек особенный. Но то, что изменение так чётко видно и случается за много лет до старости, меняет взгляд на то, что с нами происходит. Наши часы десятилетиями двигаются, а мы только сейчас это замечаем.
+Этот опрос проходил онлайн и в основном в немецкоязычных странах, а у каждой страны свои привычки. И всё же то, что изменение так заметно и случается за много лет до старости, меняет взгляд на то, что с нами происходит. Наши часы десятилетиями двигаются, а мы только сейчас это замечаем.
 
 ## 8. Когда идти к врачу (около 0:55)
 **ES.** Dicho todo esto, hay casos en que despertarse temprano sí merece una consulta, y conviene conocerlos con calma. El Instituto Nacional sobre el Envejecimiento de Estados Unidos recomienda hablar con un médico si llevas dos o tres semanas cansado y sin poder hacer tus actividades de siempre. También conviene contarlo cuando los despertares tempranos vienen acompañados de tristeza o falta de ganas que se alargan por semanas, porque las revisiones médicas describen que despertarse muy temprano puede acompañar a la depresión. Y si roncas fuerte y te levantas sin sentirte descansado, vale la pena revisar que no haya apnea del sueño.
