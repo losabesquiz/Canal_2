@@ -4,13 +4,13 @@
 Каркас = порядок шагов ПО СМЫСЛУ (роли шагов, словарь в tools/roli.py). Стиль = обёртка: голос и рамка.
 Часы, слои, залы музея — это обёртка, под ними один и тот же «список причин».
 Программа читает реестр (REESTR_KANAL2.xlsx) и предлагает 3 варианта из РАЗНЫХ семей каркаса:
-одна семья не больше 2 выпусков подряд, семья прошлого выпуска идёт в конец очереди,
+семья не повторяется в последних 4 выпусках («список» не больше 2 из 10),
 стили последних двух выпусков не берутся. Сходство с прошлыми считается по ролям, не по названиям.
 Выбор из трёх делается по материалу темы (правило Асель: стиль под материал, а не наугад),
 выбранный каркас пишется в шапку файла выпуска и в реестр: «Каркас (шаги)», «Тип каркаса», «Стиль из каталога»."""
 import sys,os,re,random,difflib,openpyxl
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-from roli import role,roles,unknown,family_of,sim,FAM,HOME,FIT
+from roli import role,roles,unknown,family_of,sim,FAM,HOME,FIT,WINDOW,LIST_CAP
 N=int(sys.argv[1]) if len(sys.argv)>1 else 0
 NABOR=int(sys.argv[2]) if len(sys.argv)>2 else 1
 # Обёртки стилей: (код, задача, доля %). Для семьи «список» шаги берутся отсюда;
@@ -56,11 +56,11 @@ def fam_row(r):
 fam_used=[fam_row(r) for r in past]
 nez=sorted({x for k in kar for x in unknown(k)})
 recent=set(st_used[-2:]);count8=st_used[-5:].count(8)
-# одна семья не больше 2 выпусков подряд; семья прошлого выпуска — в конец очереди
-ban={fam_used[-1]} if len(fam_used)>=2 and fam_used[-1]==fam_used[-2] else set()
+# ротация: семья не повторяется в последних WINDOW выпусках, «список» не больше LIST_CAP из последних 10
+ban=set(fam_used[-WINDOW:])
+if fam_used[-10:].count('список')>=LIST_CAP: ban.add('список')
 fams=[f for f in FAM if f not in ban]
 random.seed(N*7919+NABOR*104729);random.shuffle(fams)
-fams.sort(key=lambda f:f==(fam_used[-1] if fam_used else None))
 free_bands=[b for b in 'ABC' if b not in bands[-2:]] or [b for b in 'ABC' if b!=bands[-1]]
 def style_for(f):
     pool=[k for k in S if HOME.get(k,'список')=='список'] if f=='список' else FIT[f]
@@ -74,16 +74,16 @@ out=[f"# Каркас для выпуска {N}: три варианта (наб
      "Каркас = порядок шагов по смыслу (роли). Стиль = обёртка: голос и рамка. Сходство считается по ролям, не по названиям шагов.",
      "Каркас выбирать ПОСЛЕ сбора материала: тот, на который материал ложится сам (PROMPT_SCENARIY_RU.md, шаг 4а). Цифры длины и ритма — ориентир, а не норма: глава такой длины, сколько нужно её материалу; нет материала — главу убрать или слить, воду не лить; текст под цифры не подгонять.",
      f"Прошлые выпуски: семьи каркаса {fam_used}, стили {st_used}, полосы длины {bands}, ритм прошлого {rh[-1] if rh else '-'}."]
-if ban: out.append(f"Семья «{next(iter(ban))}» была 2 выпуска подряд, в этот раз её нет.")
+if ban: out.append(f"Не берём семьи из последних {WINDOW} выпусков и «список», если он уже {LIST_CAP} раза в последних 10: {sorted(ban)}. Доступно семей: {len(fams)} из {len(FAM)}, плюс «своя» (собрать каркас под материал самой, шаг 4а).")
 if nez: out.append(f"!!! Шаги без роли в реестре: {nez}. Дописать их в tools/roli.py (ROLE), иначе сходство занижено.")
 chosen=[];skipped=[]
 for f in fams:  # вариант, похожий по ролям на один из 2 последних выпусков (0.5 и выше), пропускаем
     if len(chosen)==3: break
     k=style_for(f);beats=beats_for(f,k)
-    last=[round(sim([b_[1] for b_ in beats],roles(p)),2) for p in kar[-2:]]
+    last=[round(sim([b_[1] for b_ in beats],roles(p)),2) for p in kar[-WINDOW:]]
     if any(x>=0.5 for x in last): skipped.append(f"{f} {last}");continue
     chosen.append((f,k,beats))
-if skipped: out.append("Пропущены, слишком похожи по ролям на 2 последних выпуска: "+'; '.join(skipped)+".")
+if skipped: out.append("Пропущены, слишком похожи по ролям на последние выпуски: "+'; '.join(skipped)+".")
 out.append(f"Выбрать один вариант по материалу темы (не наугад). Если ни один не подходит, другой набор: python3 -I tools/karkas.py {N} {NABOR+1}\nЗаписать в шапку файла и в реестр: «Каркас (шаги)» = шаги, «Тип каркаса» = семья, «Стиль из каталога» = стиль.\n")
 for i,(f,k,beats) in enumerate(chosen):
     fname,fdesc,_=FAM[f]
@@ -101,6 +101,6 @@ for i,(f,k,beats) in enumerate(chosen):
         if not sub_done and cum/150>=2.2:
             out.append(f"- **подписка** [ПОДПИСКА] (1–2 фразы, ≈{int(cum/150)}:{int(((cum/150)%1)*60):02d}): своими словами, привязать к мысли этого шага");seq.append('подписка');rs.append('ПОДПИСКА');sub_done=True
     sims=[round(sim(rs,roles(p)),2) for p in kar]
-    out.append(f"\nШаги: {' → '.join(seq)}\nРоли: {' → '.join(rs)}\nСходство по ролям с прошлыми выпусками {kar_n}: {sims or 'нет данных'} (с двумя последними нужно ниже 0.5)")
+    out.append(f"\nШаги: {' → '.join(seq)}\nРоли: {' → '.join(rs)}\nСходство по ролям с прошлыми выпусками {kar_n}: {sims or 'нет данных'} (с последними четырьмя нужно ниже 0.5)")
 open(f'KARKAS_EP{N:02d}'+(f'_nabor{NABOR}' if NABOR>1 else '')+'.md','w',encoding='utf-8').write('\n'.join(out)+'\n')
 print('\n'.join(out))
