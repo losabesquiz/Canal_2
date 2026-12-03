@@ -72,6 +72,7 @@ def beats_for(f,k):
     return [(c,role(c) or '?'+c,t,sh) for c,t,sh in S[h][1]]
 out=[f"# Каркас для выпуска {N}: три варианта (набор {NABOR})",
      "Каркас = порядок шагов по смыслу (роли). Стиль = обёртка: голос и рамка. Сходство считается по ролям, не по названиям шагов.",
+     "Каркас выбирать ПОСЛЕ сбора материала: тот, на который материал ложится сам (PROMPT_SCENARIY_RU.md, шаг 4а). Цифры длины и ритма — ориентир, а не норма: глава такой длины, сколько нужно её материалу; нет материала — главу убрать или слить, воду не лить; текст под цифры не подгонять.",
      f"Прошлые выпуски: семьи каркаса {fam_used}, стили {st_used}, полосы длины {bands}, ритм прошлого {rh[-1] if rh else '-'}."]
 if ban: out.append(f"Семья «{next(iter(ban))}» была 2 выпуска подряд, в этот раз её нет.")
 if nez: out.append(f"!!! Шаги без роли в реестре: {nez}. Дописать их в tools/roli.py (ROLE), иначе сходство занижено.")
@@ -92,14 +93,15 @@ for i,(f,k,beats) in enumerate(chosen):
     sh=random.randint(12,22)
     while rh and abs(sh-last_rh[2])<4: sh=random.randint(12,22)
     lg=random.randint(1,6);sd=round(random.uniform(5.5,8),1)
-    out.append(f"\n## Вариант {i+1}: каркас «{fname}» ({f}) + стиль {k}. {CAT[k]}\nКаркас: {fdesc}.\nДлина: полоса {b}, ≈{chars} знаков озвучки, ≈{words} слов, ≈{words/150:.0f} мин. Ритм-цель: среднее {avg}, коротких {sh}%, длинных {lg}%, разброс {sd}.\n")
+    out.append(f"\n## Вариант {i+1}: каркас «{fname}» ({f}) + стиль {k}. {CAT[k]}\nКаркас: {fdesc}.\nДлина-ориентир: полоса {b}, ≈{chars} знаков озвучки, ≈{words} слов, ≈{words/150:.0f} мин. Ритм-цель: среднее {avg}, коротких {sh}%, длинных {lg}%, разброс {sd}.\n")
     cum=0;sub_done=False;seq=[];rs=[]
     ws_=[round(words*b_[-1]/100) for b_ in beats]
     if ws_[0]>130:  # вступление не больше ~55 секунд (правило Асель)
         extra=ws_[0]-130;ws_[0]=130;mi=max(range(len(ws_)),key=lambda j:ws_[j]);ws_[mi]+=extra
-    for (code,rl,task,share),w in zip(beats,ws_):
+    for j,((code,rl,task,share),w) in enumerate(zip(beats,ws_)):
         start=cum/150
-        out.append(f"- **{code}** [{rl}] (≈{w} слов, с {int(start)}:{int((start%1)*60):02d}): {task}")
+        dl=f"до {w} слов, вступление не длиннее минуты" if j==0 else f"ориентир {round(w*0.7)}–{round(w*1.3)} слов"
+        out.append(f"- **{code}** [{rl}] ({dl}, начало ≈ {int(start)}:{int((start%1)*60):02d}): {task}")
         seq.append(code);rs.append(rl);cum+=w
         if not sub_done and cum/150>=2.2:
             out.append(f"- **подписка** [ПОДПИСКА] (1–2 фразы, ≈{int(cum/150)}:{int(((cum/150)%1)*60):02d}): своими словами, привязать к мысли этого шага");seq.append('подписка');rs.append('ПОДПИСКА');sub_done=True
