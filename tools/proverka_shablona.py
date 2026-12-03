@@ -1,5 +1,6 @@
 """Проверка выпуска на шаблонность против прошлых выпусков канала.
-Запуск: python3 -I tools/proverka_shablona.py EP02_OZVUCHKA_ES.txt
+Запуск: python3 -I tools/proverka_shablona.py EP02_OZVUCHKA_ES.txt --row 4
+(--row: номер строки выпуска в листе «Реестр»; тогда сравниваются и все колонки реестра с прошлыми выпусками)
 Сравнивает чистую озвучку нового выпуска со всеми EP*_OZVUCHKA_ES.txt в папке:
 1) общие связки из 4 слов (кроме служебных),
 2) одинаковые начала фраз во вступлении и в концовке,
@@ -26,6 +27,7 @@ def shape(ss):
             'вопросов':t.count('?')}
 def opening(s): return ' '.join(words(s)[:3])
 new=sys.argv[1]
+ROW=int(sys.argv[sys.argv.index('--row')+1]) if '--row' in sys.argv else None
 N=sents(open(new,encoding='utf-8').read())
 gn=grams(N);sn=shape(N)
 print('НОВЫЙ',new,sn)
@@ -46,3 +48,21 @@ for old in sorted(glob.glob('EP*_OZVUCHKA_ES.txt')):
     print('   форма прошлого:',so,'| похожи:',close)
     problems+=len(common)+len(same_end)+len(same_beg)+(1 if len(close)>3 else 0)
 print('\nИТОГ:', 'шаблонных совпадений нет' if problems==0 else f'есть совпадения ({problems}), переписать перед выдачей')
+
+if ROW:
+    import openpyxl
+    ws=openpyxl.load_workbook('REESTR_KANAL2.xlsx',read_only=True)['Реестр']
+    rows=list(ws.iter_rows(min_row=2,values_only=True))
+    head=rows[0];data={i+2:r for i,r in enumerate(rows) if i>0 and r and r[1]}
+    skip={'№','Символов','Глав','Слов по главам','Ритм','Тема (название)','Хит-основа','Вступление (секунд)','Визуальный','Музыка','Композиция'}
+    KEY=('Стиль','Рамка','Заход','Хук','Форма названия','Надпись на обложке','Тип концовки','Структура','Герой')
+    me=data[ROW];rp=0
+    for r,row in data.items():
+        if r>=ROW: continue
+        same=[str(head[c])[:40] for c in range(len(head)) if head[c] and not any(str(head[c]).startswith(s) for s in skip)
+              and me[c] and row[c] and str(me[c]).strip().lower()==str(row[c]).strip().lower()]
+        key=[s for s in same if s.startswith(KEY)]
+        print(f'\n== реестр: строка {ROW} против строки {r}: одинаковых колонок {len(same)}')
+        for s in same: print('   =',s)
+        if r==ROW-1 and key: print('   !!! совпадают ключевые колонки с прошлым выпуском:',key); rp+=len(key)
+    print('ИТОГ реестра:','ключевые колонки отличаются от прошлого выпуска' if rp==0 else 'поменять ключевые колонки')
