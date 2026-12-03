@@ -1,5 +1,6 @@
-# Выпуск 2. Рабочий файл, версия 2 (испанский + русский)
+# Выпуск 2. Рабочий файл, версия 3 (испанский + русский)
 Написан целиком по порядку, который я проговорил Асель: сначала задача каждого куска хита, потом своя сцена из своей темы, потом проверка каждой фразы и ритма по цифрам. Слова хита не использованы. Структура выпуска 1 (утро героини по часам) не повторена.
+Версия 3 (3 дек): ритм. Длина предложений теперь чередуется сильнее (короткие 15%, длинные 25+ слов 2%, разброс 5.7 вместо 4.7), склеены пары средних фраз там, где мысль течёт, убраны три одинаковых оборота «casi todos conocemos / hemos vivido», вывод главы 8 не повторяет мысль, а возвращает к платью.
 Версия 2 (3 дек): Асель сказала, что v1 читается легко, но нужно длиннее и с лучшим удержанием, чем у хита. Добавлены 3 главы с проверенным материалом («жалко выбрасывать», «вещи того, кем мы собирались стать», «кому это пригодится»), одна открытая петля посередине (гитара и фото), без пересказов «итак, сегодня мы узнали» (у хита на них, по моей оценке, уходят зрители).
 
 **Название (ES):** El verdadero secreto de las personas que viven con pocas cosas (y no es el minimalismo)
@@ -36,93 +37,93 @@
 ---
 
 ## 0. Вступление (≈0:49, старт ≈0:00)
-**ES.** Seguro conoces una casa así. Entras y casi no hay nada sobre las mesas. Los cajones cierran bien y no hay cosas amontonadas en el piso del armario. Pero si pides unas tijeras, la persona que vive ahí sabe exactamente dónde están. Y no parece que se prive de nada. Tampoco parece que lo haga con esfuerzo.
+**ES.** Seguro conoces una casa así. Entras y casi no hay nada sobre las mesas. Los cajones cierran bien, en el piso del armario no hay nada amontonado, y si pides unas tijeras, la persona que vive ahí sabe exactamente en qué cajón están. Y no parece que se prive de nada. Tampoco parece que lo haga con esfuerzo.
 
 ¿Cómo lo logra? ¿Será que no se encariña con las cosas? ¿Será que tiene más espacio que los demás? ¿O será que nunca le costó soltar nada? Hoy vamos a ver qué pasa en la cabeza justo antes de guardar algo en una caja. Y al final te cuento qué hacen distinto los que no tienen esas cajas, porque se puede probar esta misma semana.
 
-**RU.** Ты наверняка знаешь такой дом. Входишь, а на столах почти ничего нет. Ящики закрываются, и в шкафу на полу ничего не свалено. Но если попросить ножницы, хозяин точно знает, где они лежат. И не похоже, что он себя в чём-то ограничивает. Не похоже и что ему это тяжело даётся.
+**RU.** Ты наверняка знаешь такой дом. Входишь, а на столах почти ничего нет. Ящики закрываются, на полу в шкафу ничего не свалено, а если попросить ножницы, хозяин точно знает, в каком они ящике. И не похоже, что он себя в чём-то ограничивает. Не похоже и что ему это тяжело даётся.
 
 Как у него получается? Может, он просто не привязывается к вещам? Может, у него места больше, чем у других? Или ему никогда не было трудно с чем-то расстаться? Сегодня посмотрим, что происходит в голове прямо перед тем, как мы убираем что-то в коробку. А в конце я расскажу, что делают иначе те, у кого таких коробок нет, потому что это можно попробовать уже на этой неделе.
 
 ## 1. Коробка в шкафу (≈1:08, старт ≈0:49)
-**ES.** Antes de hablar de esa casa, hablemos de la nuestra. Casi todos tenemos una caja. Está al fondo del armario, en el garaje o debajo de la cama. Lleva ahí siete años y nadie la abrió ni una vez. Cuando alguien propone tirarla, la respuesta es siempre la misma. Déjala, por si acaso.
+**ES.** Antes de hablar de esa casa, hablemos de la nuestra. Casi todos tenemos una caja. Está al fondo del armario, en el garaje o debajo de la cama. Lleva ahí siete años. Nadie la abrió ni una vez. Cuando alguien propone tirarla, la respuesta es siempre la misma. Déjala, por si acaso.
 
-¿Por qué cuesta tanto? En 1990, tres investigadores hicieron un experimento sencillo con unos cuarenta estudiantes de la Universidad de Cornell. A unos les regalaron una taza y les preguntaron por cuánto la venderían. A otros no les regalaron nada y les preguntaron cuánto pagarían por esa misma taza. Los que tenían la taza pedían más del doble. Era la misma taza. Lo único distinto era que ahora era suya.
+¿Por qué cuesta tanto? En 1990, tres investigadores hicieron un experimento sencillo con unos cuarenta estudiantes de la Universidad de Cornell. A unos les regalaron una taza y les preguntaron por cuánto la venderían. A otros no les regalaron nada y les preguntaron cuánto pagarían por esa misma taza. Los que tenían la taza pedían más del doble. Era la misma taza. Solo que ahora era suya.
 
-A eso lo llamaron efecto de dotación. Se ha repetido muchas veces con otros objetos. No dice que alguien sea apegado o terco. Dice que, cuando algo pasa a ser nuestro, dejarlo ir se siente como perder. Lo sabe cualquiera que haya intentado regalar un abrigo viejo.
+A eso lo llamaron efecto de dotación, y desde entonces se ha repetido muchas veces con otros objetos. No dice que alguien sea apegado o terco. Dice que, cuando algo pasa a ser nuestro, dejarlo ir se siente como perder. Lo sabe cualquiera que haya intentado regalar un abrigo viejo.
 
-**RU.** Но прежде чем говорить о том доме, поговорим о нашем. Почти у каждого из нас есть коробка. Она стоит в глубине шкафа, в гараже или под кроватью. Ей семь лет, и её никто ни разу не открывал. Когда кто-то предлагает её выбросить, ответ всегда один и тот же. Оставь, на всякий случай.
+**RU.** Но прежде чем говорить о том доме, поговорим о нашем. Почти у каждого из нас есть коробка. Она стоит в глубине шкафа, в гараже или под кроватью. Она лежит там семь лет. Её никто ни разу не открывал. Когда кто-то предлагает её выбросить, ответ всегда один и тот же. Оставь, на всякий случай.
 
-Почему это так трудно? В 1990 году трое исследователей провели простой эксперимент примерно с сорока студентами Корнелльского университета. Одним подарили кружку и спросили, за сколько они её продадут. Другим ничего не дарили и спросили, сколько они заплатили бы за такую же кружку. Те, у кого кружка была, просили больше чем вдвое. Кружка была та же. Единственное отличие в том, что теперь она была их.
+Почему это так трудно? В 1990 году трое исследователей провели простой эксперимент примерно с сорока студентами Корнелльского университета. Одним подарили кружку и спросили, за сколько они её продадут. Другим ничего не дарили и спросили, сколько они заплатили бы за такую же кружку. Те, у кого кружка была, просили больше чем вдвое. Кружка была та же. Просто теперь она была их.
 
-Это назвали эффектом владения. Его много раз повторяли с другими предметами. Он не говорит, что человек привязчивый или упрямый. Он говорит, что когда вещь становится нашей, расстаться с ней ощущается как потеря. Это знает любой, кто пытался отдать старое пальто.
+Это назвали эффектом владения, и с тех пор его много раз повторяли с другими предметами. Он не говорит, что человек привязчивый или упрямый. Он говорит, что когда вещь становится нашей, расстаться с ней ощущается как потеря. Это знает любой, кто пытался отдать старое пальто.
 
-## 2. Вещи «для особого случая» (≈1:21, старт ≈1:57)
-**ES.** Pero la caja no lo explica todo. Hay cosas que ni siquiera están en una caja. Están en la vitrina. Las copas que salen solo en Navidad. Las toallas buenas, que son para cuando venga visita. La camisa que se compró hace tres años para una ocasión que nunca llegó.
+## 2. Вещи «для особого случая» (≈1:22, старт ≈1:57)
+**ES.** Pero la caja no lo explica todo, porque hay cosas que ni siquiera están en una caja. Están en la vitrina. Las copas que salen solo en Navidad. Las toallas buenas, que son para cuando venga visita. La camisa que se compró hace tres años para una ocasión que nunca llegó.
 
 ¿Por qué esas cosas se quedan ahí? Dos investigadores de marketing, Jacqueline Rifkin y Jonah Berger, hicieron seis experimentos sobre esto. En uno, a 121 personas les dieron un cuaderno nuevo. Algunas tuvieron la oportunidad de usarlo para resolver unos acertijos y no lo usaron. Después, esas personas lo usaron menos que las demás. Con una botella de vino imaginaria pasó lo mismo. Quienes imaginaron que habían decidido no abrirla una noche la veían como más especial y pensaban abrirla menos.
 
-Los autores lo llaman espiral de lo especial. Cada vez que algo no se usa, parece un poco más valioso. Y entonces nunca llega el momento justo. Una cosa común termina convertida en tesoro. Y un tesoro no se tira.
+Los autores lo llaman espiral de lo especial. Cada vez que algo no se usa, parece un poco más valioso. Y entonces nunca llega el momento justo, y una cosa común termina convertida en tesoro. Y los tesoros no se tiran.
 
 Si en tu casa también hay unas copas que solo salen una vez al año, suscríbete al canal. Falta la parte que explica qué guardamos de verdad cuando guardamos todo esto.
 
-**RU.** Но коробка объясняет не всё. Есть вещи, которые даже не лежат в коробке. Они стоят в серванте. Бокалы, которые достают только на Рождество. Хорошие полотенца, которые для гостей. Рубашка, купленная три года назад для случая, который так и не наступил.
+**RU.** Но коробка объясняет не всё, потому что есть вещи, которые даже не лежат в коробке. Они стоят в серванте. Бокалы, которые достают только на Рождество. Хорошие полотенца, которые для гостей. Рубашка, купленная три года назад для случая, который так и не наступил.
 
 Почему эти вещи остаются на месте? Двое исследователей маркетинга, Жаклин Рифкин и Джона Бергер, провели шесть экспериментов на эту тему. В одном 121 человеку выдали новую тетрадь. У некоторых была возможность использовать её, чтобы решать головоломки, и они её не использовали. Потом эти люди пользовались ею меньше остальных. С воображаемой бутылкой вина получилось то же самое. Те, кто представлял, что однажды вечером решил её не открывать, считали её более особенной и собирались открывать её реже.
 
-Авторы назвали это спиралью особенного. Каждый раз, когда вещь не используют, она кажется чуть ценнее. И тогда подходящий момент так и не наступает. Обычная вещь превращается в сокровище. А сокровище не выбрасывают.
+Авторы назвали это спиралью особенного. Каждый раз, когда вещь не используют, она кажется чуть ценнее. И тогда подходящий момент так и не наступает, а обычная вещь превращается в сокровище. А сокровища не выбрасывают.
 
 Если и у тебя дома есть бокалы, которые достают раз в год, подпишись на канал. Впереди то, что объясняет, что мы на самом деле храним, когда храним всё это.
 
-## 3. Сказать «жалко выбрасывать» (≈0:55, старт ≈3:18)
+## 3. Сказать «жалко выбрасывать» (≈0:52, старт ≈3:18)
 **ES.** Hay otra frase que sale casi siempre junto a la caja. ¿Cómo voy a tirar esto, si está nuevo? Esa frase no habla de la cosa. Habla del dinero que costó.
 
-El psicólogo Hal Arkes estudió esto en los años noventa. Vio que a la gente le molesta mucho parecer derrochadora. Tanto, que eso cambia lo que decide, aunque no tenga mucha lógica. En 2025, un equipo de la Universidad de Hong Kong repitió sus experimentos con 659 personas. El efecto apareció en algunos casos y en otros no. Así que no es una regla fija.
+En los años noventa, el psicólogo Hal Arkes vio que a la gente le molesta tanto parecer derrochadora que eso cambia lo que decide, aunque no tenga mucha lógica. En 2025, un equipo de la Universidad de Hong Kong repitió sus experimentos con 659 personas. El efecto apareció en algunos casos y en otros no. No es una regla fija.
 
-Pero casi todos conocemos esa sensación. El aparato de cocina que usamos dos veces. Los zapatos que aprietan pero costaron caros. Tirarlos parece tirar el dinero. Y el dinero ya se gastó, se quede o no el aparato en el armario.
+En cualquier casa hay ejemplos. El aparato de cocina que usamos dos veces. Los zapatos que aprietan pero costaron caros. Tirarlos parece tirar el dinero. Y el dinero ya se gastó, se quede o no el aparato en el armario.
 
 **RU.** Есть ещё одна фраза, которая почти всегда звучит рядом с коробкой. Как я это выброшу, оно же новое? Эта фраза не про вещь. Она про деньги, которые за неё заплатили.
 
-Психолог Хэл Аркс изучал это в девяностые. Он увидел, что людям очень неприятно выглядеть расточительными. Настолько, что это меняет их решения, даже когда в этом мало логики. В 2025 году команда Гонконгского университета повторила его эксперименты на 659 людях. Эффект появился в одних случаях и не появился в других. Так что это не жёсткое правило.
+В девяностые психолог Хэл Аркс увидел, что людям так неприятно выглядеть расточительными, что это меняет их решения, даже когда в этом мало логики. В 2025 году команда Гонконгского университета повторила его эксперименты на 659 людях. Эффект появился в одних случаях и не появился в других. Это не жёсткое правило.
 
-Но почти все знают это чувство. Кухонный прибор, которым пользовались два раза. Туфли, которые жмут, но стоили дорого. Выбросить их кажется всё равно что выбросить деньги. А деньги уже потрачены, останется прибор в шкафу или нет.
+Примеры есть в любом доме. Кухонный прибор, которым пользовались два раза. Туфли, которые жмут, но стоили дорого. Выбросить их кажется всё равно что выбросить деньги. А деньги уже потрачены, останется прибор в шкафу или нет.
 
-## 4. Сколько весит коробка (≈1:15, старт ≈4:12)
+## 4. Сколько весит коробка (≈1:13, старт ≈4:11)
 **ES.** Ahora bien, una caja cerrada en un armario no molesta a nadie, ¿verdad? Quizás sí. En 2016, un equipo de investigadores de Estados Unidos le preguntó a 1394 personas por las cosas que tenían en casa. Tenían 54 años en promedio, y en su mayoría eran mujeres. Entre quienes sentían que sus cosas les estorbaban más, la satisfacción con la vida era menor. También era menor la sensación de que su casa era de verdad un hogar.
 
-Esa muestra tiene un límite. Eran personas que habían pedido ayuda por el desorden, así que no representan a todo el mundo. Y el estudio no puede decir qué causa qué. Quizás quien tiene más preocupaciones acumula más. Aun así, hay algo que casi todos conocemos. La puerta de un armario que ya no cierra bien tiene su propio peso, aunque nadie la mire.
+Esa muestra tiene un límite. Eran personas que habían pedido ayuda por el desorden, así que no representan a todo el mundo. Y el estudio no puede decir qué causa qué, porque quizás quien tiene más preocupaciones simplemente acumula más. Aun así, la puerta de un armario que ya no cierra bien tiene su propio peso, aunque nadie la mire.
 
 Un análisis posterior, con los mismos datos, comparó a 225 personas de entre 65 y 84 años con otras 225 más jóvenes. La relación entre el desorden y la satisfacción con la vida fue parecida en los dos grupos. No es cosa de una sola edad.
 
 **RU.** Но закрытая коробка в шкафу никому не мешает, правда? Возможно, мешает. В 2016 году группа исследователей из США спросила 1394 человека о вещах, которые у них дома. Им было в среднем 54 года, и в основном это были женщины. У тех, кто чувствовал, что вещи им больше мешают, удовлетворённость жизнью была ниже. Ниже было и ощущение, что дом по-настоящему дом.
 
-У этой выборки есть ограничение. Это были люди, которые обращались за помощью из-за беспорядка, так что они не представляют всех. И исследование не может сказать, что из чего следует. Возможно, у того, у кого больше забот, вещей копится больше. И всё же есть то, что знаем почти все. Дверца шкафа, которая уже плохо закрывается, имеет свой вес, даже если на неё никто не смотрит.
+У этой выборки есть ограничение. Это были люди, которые обращались за помощью из-за беспорядка, так что они не представляют всех. И исследование не может сказать, что из чего следует, ведь, возможно, у того, у кого больше забот, просто копится больше вещей. И всё же дверца шкафа, которая уже плохо закрывается, имеет свой вес, даже если на неё никто не смотрит.
 
 Более поздний анализ тех же данных сравнил 225 человек от 65 до 84 лет и ещё 225 более молодых. Связь между беспорядком и удовлетворённостью жизнью была похожей в обеих группах. Дело не в одном возрасте.
 
-## 5. Внимание и дела, оставленные на полпути (≈1:14, старт ≈5:27)
-**ES.** ¿Y cómo puede pesar algo que ni miramos? Un experimento de la Universidad de Princeton, de 2011, mostró algo curioso. Las imágenes que vemos al mismo tiempo compiten entre sí por la atención del cerebro. Se estorban unas a otras. Fue en un laboratorio y con imágenes en una pantalla, no en una casa. Pero se parece a algo conocido. Sobre la mesa hay unas llaves, tres cartas, el control remoto y una cuenta sin pagar. Y cuesta saber cuál de todas es la que importa.
+## 5. Внимание и дела, оставленные на полпути (≈1:15, старт ≈5:24)
+**ES.** ¿Y cómo puede pesar algo que ni miramos? Un experimento de la Universidad de Princeton, de 2011, mostró algo curioso. Las imágenes que vemos al mismo tiempo compiten entre sí por la atención del cerebro. Se estorban unas a otras. Fue en un laboratorio y con imágenes en una pantalla, no en una casa. Pero se parece a algo conocido. Sobre la mesa hay unas llaves, tres cartas, el control remoto y una cuenta sin pagar, y uno mira todo eso sin saber cuál de todas es la que importa.
 
 Otro estudio visitó las casas de 60 parejas en las que los dos trabajaban. Cada uno recorrió su casa y la describió con sus propias palabras. Las esposas que hablaban de cosas desordenadas y proyectos sin terminar tuvieron un resultado distinto en los días siguientes. Su cortisol, la hormona del estrés, bajaba menos durante el día. Las que hablaban de su casa como un lugar de descanso tuvieron una bajada más marcada. Ojo, fueron solo 60 parejas, y se midieron palabras, no objetos. Pero muestra que no pesan solo las cosas. También pesa lo que dejamos a medias.
 
-**RU.** Но как может давить то, на что мы даже не смотрим? Эксперимент Принстонского университета 2011 года показал любопытную вещь. Изображения, которые мы видим одновременно, соревнуются между собой за внимание мозга. Они мешают друг другу. Это было в лаборатории и на изображениях на экране, а не в доме. Но это похоже на знакомое. На столе лежат ключи, три письма, пульт и неоплаченный счёт. И трудно понять, какой из них главный.
+**RU.** Но как может давить то, на что мы даже не смотрим? Эксперимент Принстонского университета 2011 года показал любопытную вещь. Изображения, которые мы видим одновременно, соревнуются между собой за внимание мозга. Они мешают друг другу. Это было в лаборатории и на изображениях на экране, а не в доме. Но это похоже на знакомое. На столе лежат ключи, три письма, пульт и неоплаченный счёт, и смотришь на всё это, не понимая, что из этого главное.
 
 Другое исследование побывало в домах 60 пар, в которых работали оба. Каждый обошёл свой дом и описал его своими словами. У жён, которые говорили о беспорядке и недоделанных делах, в следующие дни результат был другим. Их кортизол, гормон стресса, в течение дня снижался слабее. У тех, кто говорил о доме как о месте отдыха, снижение было заметнее. Но это были всего 60 пар, и измеряли слова, а не предметы. Однако это показывает, что давят не только вещи. Давит и то, что мы оставили на полпути.
 
-## 6. Вещи того, кем мы собирались стать (≈1:13, старт ≈6:41)
+## 6. Вещи того, кем мы собирались стать (≈1:14, старт ≈6:39)
 **ES.** En la caja casi siempre hay algo que dejamos a medias. Una guitarra con dos cuerdas rotas. Un libro de cocina japonesa. Unas pesas que se usaron un mes. Son cosas que compramos para alguien que íbamos a ser.
 
 David Ekerdt, de la Universidad de Kansas, lleva años entrevistando a personas mayores que se mudan a una casa más pequeña. Tienen que decidir qué llevar y qué dejar. En uno de sus trabajos escribe algo que casi todos reconocemos. Mucha gente compra cosas para estrenar una nueva versión de sí misma. Músico, cocinero, deportista. Cuando esa versión no llega, las cosas se quedan.
 
-Por eso la guitarra cuesta tanto. Tirarla parece decir que ya no vamos a tocar nunca. Y eso duele más que perder la guitarra. Pero también se puede mirar al revés. Comprarla fue una forma de probar, y probar algo nuevo no es un fracaso aunque no siga. Lo que probamos queda en nosotros, esté o no la guitarra en el armario. Qué hacen con esa guitarra los que viven con pocas cosas tiene que ver con una foto.
+Por eso cuesta tanto tirar la guitarra, como si eso dijera que ya no vamos a tocar nunca. Y eso duele más que perder la guitarra. Pero también se puede mirar al revés. Comprarla fue una forma de probar, y probar algo nuevo no es un fracaso aunque no siga. Lo que probamos queda en nosotros, esté o no la guitarra en el armario. Qué hacen con esa guitarra los que viven con pocas cosas tiene que ver con una foto.
 
 **RU.** В коробке почти всегда есть что-то, что мы бросили на полпути. Гитара с двумя порванными струнами. Книга японской кухни. Гантели, которыми пользовались месяц. Это вещи, которые мы купили для того, кем собирались стать.
 
 Дэвид Экердт из Канзасского университета много лет расспрашивает пожилых людей, которые переезжают в дом поменьше. Им нужно решить, что взять, а что оставить. В одной из своих работ он пишет то, что узнают почти все. Многие покупают вещи, чтобы начать новую версию себя. Музыкант, повар, спортсмен. Когда эта версия не наступает, вещи остаются.
 
-Поэтому с гитарой так трудно. Выбросить её кажется всё равно что сказать, что мы уже никогда не будем играть. И это больнее, чем потерять гитару. Но можно посмотреть и наоборот. Купить её было способом попробовать, а попробовать что-то новое не провал, даже если не продолжил. То, что мы попробовали, остаётся в нас, лежит гитара в шкафу или нет. Что делают с такой гитарой те, кто живёт с малым количеством вещей, связано с фотографией.
+Поэтому гитару так трудно выбросить, будто это значит, что мы уже никогда не будем играть. И это больнее, чем потерять гитару. Но можно посмотреть и наоборот. Купить её было способом попробовать, а попробовать что-то новое не провал, даже если не продолжил. То, что мы попробовали, остаётся в нас, лежит гитара в шкафу или нет. Что делают с такой гитарой те, кто живёт с малым количеством вещей, связано с фотографией.
 
-## 7. Дело не в количестве (≈0:40, старт ≈7:54)
+## 7. Дело не в количестве (≈0:40, старт ≈7:53)
 **ES.** Hasta aquí parece que la solución es tener menos cosas. Pero los mismos investigadores definen el desorden de otra manera. Para ellos es tener más cosas de las que la vida diaria aguanta, de modo que empiezan a estorbar. Lo que cuenta es cuánto estorban.
 
 Imagina una casa con cientos de libros que se leen todos los meses. Y ahora imagina un armario con trece bufandas que nadie se pone. La primera tiene más cosas. La segunda tiene más estorbo. Por eso no hace falta ser minimalista. Basta con que lo que hay en casa se use o signifique algo.
@@ -131,27 +132,27 @@ Imagina una casa con cientos de libros que se leen todos los meses. Y ahora imag
 
 Представь дом с сотнями книг, которые читают каждый месяц. А теперь представь шкаф с тринадцатью шарфами, которые никто не надевает. В первом больше вещей. Во втором больше помех. Поэтому быть минималистом не обязательно. Достаточно, чтобы то, что есть дома, использовалось или что-то значило.
 
-## 8. Что мы на самом деле храним (≈1:51, старт ≈8:34)
+## 8. Что мы на самом деле храним (≈1:49, старт ≈8:33)
 **ES.** Entonces, ¿por qué no soltamos lo que nos estorba? Hace casi cuarenta años, el investigador Russell Belk propuso una idea sencilla. Nuestras cosas forman parte de quienes somos. El vestido que ya no nos queda es la primera cita. La camiseta del equipo es la juventud. Por eso soltarlos se siente como perder un pedazo de uno mismo.
 
 Si eso es cierto, queda una pregunta. ¿Se puede soltar la cosa y conservar el recuerdo? Tres investigadores de universidades de Estados Unidos lo probaron con 797 estudiantes que vivían en residencias. Antes de las vacaciones se pusieron carteles que pedían donar cosas que ya no usaban. En algunos, los carteles agregaban una frase. Antes de donar, sácale una foto. Los estudiantes que leyeron esa frase donaron más objetos, entre un 15 y un 35 por ciento más según la medición. Según los autores, la foto funciona porque quita el miedo a perder el recuerdo y esa parte de uno mismo. Una de las autoras comentó que lo más probable es que casi nadie vuelva a mirar esas fotos. Pero saber que existen alcanza.
 
-Y aquí aparece la respuesta a la casa del principio. Quienes viven con pocas cosas no tienen por qué sentir menos que los demás. Lo más probable es que hayan encontrado la manera de guardar el recuerdo en otro lugar, y no en el armario. Ojo, ese estudio no investigó a esas personas. Investigó qué hace más fácil soltar. Y la foto no funcionó cuando se trataba de vender, solo cuando se trataba de donar. Pero explica algo que casi todos hemos vivido. Costaba tirar las cosas porque costaba perder lo que había detrás de ellas.
+Y aquí aparece la respuesta a la casa del principio. Quienes viven con pocas cosas no tienen por qué sentir menos que los demás. Lo más probable es que hayan encontrado la manera de guardar el recuerdo en otro lugar, y no en el armario. Ojo, ese estudio no investigó a esas personas. Investigó qué hace más fácil soltar. Y la foto no funcionó cuando se trataba de vender, solo cuando se trataba de donar. Pero ayuda a entender lo del vestido. Lo difícil de tirar nunca fue la tela.
 
 **RU.** Так почему же мы не отпускаем то, что нам мешает? Почти сорок лет назад исследователь Рассел Белк предложил простую мысль. Наши вещи часть того, кто мы есть. Платье, которое уже не налезает, это первое свидание. Футболка любимой команды это молодость. Поэтому расстаться с ними ощущается как потеря кусочка себя.
 
 Если это так, остаётся вопрос. Можно ли отпустить вещь и сохранить воспоминание? Трое исследователей из американских университетов проверили это на 797 студентах, живших в общежитиях. Перед каникулами развесили объявления с просьбой отдать ненужные вещи. В некоторых объявлениях была добавлена фраза. Прежде чем отдать, сфотографируй. Студенты, прочитавшие эту фразу, отдали больше вещей, на 15–35 процентов больше в зависимости от способа подсчёта. По словам авторов, фото помогает, потому что снимает страх потерять воспоминание и эту часть себя. Одна из авторов заметила, что, скорее всего, на эти фото почти никто больше не посмотрит. Но достаточно знать, что они есть.
 
-И вот тут появляется ответ про дом из начала. У тех, кто живёт с малым количеством вещей, нет причин чувствовать меньше остальных. Скорее всего, они нашли способ хранить воспоминание в другом месте, а не в шкафу. Но это исследование не изучало этих людей. Оно изучало, что облегчает расставание. И фото не помогло, когда речь шла о продаже, только когда вещи отдавали. Зато оно объясняет то, что почти все мы переживали. Было трудно выбросить вещи, потому что было трудно потерять то, что за ними стояло.
+И вот тут появляется ответ про дом из начала. У тех, кто живёт с малым количеством вещей, нет причин чувствовать меньше остальных. Скорее всего, они нашли способ хранить воспоминание в другом месте, а не в шкафу. Но это исследование не изучало этих людей. Оно изучало, что облегчает расставание. И фото не помогло, когда речь шла о продаже, только когда вещи отдавали. Но оно помогает понять историю с платьем. Трудно было выбросить вовсе не ткань.
 
-## 9. Кому это пригодится (≈1:15, старт ≈10:25)
-**ES.** Hay una segunda parte del secreto, y también sale de las personas que se mudan. En un estudio de 2004, Ekerdt y su equipo entrevistaron a personas mayores que tenían que vaciar media casa. Lo que más alegría les daba era ver sus cosas en manos de alguien que las fuera a usar y cuidar como ellas. Por ejemplo, el mantel de los domingos en la mesa de una sobrina. O las herramientas en el taller de un vecino. Soltar así no se siente como perder. Se siente como pasar algo a otra persona.
+## 9. Кому это пригодится (≈1:18, старт ≈10:22)
+**ES.** Hay una segunda parte del secreto, y también sale de las personas que se mudan. En un estudio de 2004, Ekerdt y su equipo entrevistaron a personas mayores que tenían que vaciar media casa. Lo que más alegría les daba era ver sus cosas en manos de alguien que las fuera a usar y cuidar como ellas. Por ejemplo, el mantel de los domingos en la mesa de una sobrina, o las herramientas en el taller de un vecino que las va a usar todos los sábados. Soltar así no se siente como perder. Se siente como pasar algo a otra persona.
 
-Y hay algo más que se queda cuando las cosas se van. En 2003, dos psicólogos de Estados Unidos le preguntaron a 1279 adultos qué compra los había hecho más felices. El 57 por ciento eligió algo que vivió, como un viaje, un concierto o una cena. Solo el 34 por ciento eligió un objeto. Es una encuesta, y depende de cómo recuerda cada uno. Pero coincide con algo que pasa en cualquier reunión familiar. Nadie cuenta la historia del horno nuevo. Todos cuentan la del viaje en que llovió los cuatro días.
+Y hay algo más que se queda cuando las cosas se van. En 2003, dos psicólogos de Estados Unidos le preguntaron a 1279 adultos qué compra los había hecho más felices. El 57 por ciento eligió algo que vivió, como un viaje, un concierto o una cena. Solo el 34 por ciento eligió un objeto. Es una encuesta y depende de cómo recuerda cada uno, pero coincide con lo que pasa en cualquier reunión familiar. Nadie cuenta la historia del horno nuevo. Todos cuentan la del viaje en que llovió los cuatro días.
 
-**RU.** Есть вторая часть секрета, и она тоже от людей, которые переезжают. В исследовании 2004 года Экердт и его команда расспрашивали пожилых людей, которым нужно было освободить полдома. Больше всего радости им приносило видеть свои вещи в руках того, кто будет ими пользоваться и беречь их, как они. Например, воскресная скатерть на столе у племянницы. Или инструменты в мастерской соседа. Расставаться так не ощущается как потеря. Это ощущается как передать что-то другому человеку.
+**RU.** Есть вторая часть секрета, и она тоже от людей, которые переезжают. В исследовании 2004 года Экердт и его команда расспрашивали пожилых людей, которым нужно было освободить полдома. Больше всего радости им приносило видеть свои вещи в руках того, кто будет ими пользоваться и беречь их, как они. Например, воскресная скатерть на столе у племянницы или инструменты в мастерской соседа, который будет работать ими каждую субботу. Расставаться так не ощущается как потеря. Это ощущается как передать что-то другому человеку.
 
-И есть ещё кое-что, что остаётся, когда вещи уходят. В 2003 году двое американских психологов спросили 1279 взрослых, какая покупка сделала их счастливее. 57 процентов выбрали то, что они прожили: поездку, концерт или ужин. Только 34 процента выбрали предмет. Это опрос, и он зависит от того, как каждый вспоминает. Но это совпадает с тем, что происходит на любом семейном застолье. Никто не рассказывает историю новой духовки. Все рассказывают историю поездки, когда четыре дня шёл дождь.
+И есть ещё кое-что, что остаётся, когда вещи уходят. В 2003 году двое американских психологов спросили 1279 взрослых, какая покупка сделала их счастливее. 57 процентов выбрали то, что они прожили: поездку, концерт или ужин. Только 34 процента выбрали предмет. Это опрос, и он зависит от того, как каждый вспоминает, но он совпадает с тем, что происходит на любом семейном застолье. Никто не рассказывает историю новой духовки. Все рассказывают историю поездки, когда четыре дня шёл дождь.
 
 ## 10. Коробка ещё раз и конец (≈1:28, старт ≈11:40)
 **ES.** Volvamos a la caja del armario. Esta noche se puede abrir y mirar adentro con calma. Seguro hay tres o cuatro cosas que de verdad importan, y el resto está ahí por costumbre. A esas tres o cuatro se les puede sacar una foto o contar en voz alta de dónde vienen. Lo demás se puede regalar a alguien que lo vaya a usar, como hacían las personas que entrevistó Ekerdt. El estudio de la foto también funcionó con regalos, no con ventas.
