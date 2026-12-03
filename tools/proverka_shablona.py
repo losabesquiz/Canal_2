@@ -96,4 +96,28 @@ if ROW:
         print(f'   длина: ступень {mine_l}, у прошлых: {prev_l[-10:]}')
         if mine_l in prev_l[-10:]: print('   !!! такая длина (до 1000 знаков) уже была в последних 10 выпусках'); rp+=1
         if any(abs(mine_l-x)<3000 for x in prev_l[-2:]): print('   !!! длина ближе 3000 знаков к одному из двух последних выпусков'); rp+=1
+    # окна «СТРОГО» из листа «Меню отличий» (колонка «Режим»): похожее значение не берём, если оно было в последних N выпусках
+    import difflib
+    STRICT={'Стиль из каталога':6,'Форма названия':5,'Надпись на обложке':5,'Герой':4,'Заход':5,'Хук':5,'Тип концовки':5,'Вопрос к зрителю':4,'Предметы-якоря':10}
+    def cidx(name): return next((c for c,h in enumerate(head) if h and str(h).startswith(name)),None)
+    prevrows=[data[r] for r in sorted(data) if r<ROW]
+    for name,win in STRICT.items():
+        c=cidx(name)
+        if c is None or not me[c]: continue
+        mine_v=str(me[c]).strip().lower()
+        for k,row in enumerate(prevrows[-win:]):
+            if not row[c]: continue
+            other=str(row[c]).strip().lower()
+            if name=='Стиль из каталога':
+                import re as _re
+                a,b=_re.match(r'\d+',mine_v),_re.match(r'\d+',other)
+                hit=bool(a and b and a.group()==b.group())
+            elif name=='Предметы-якоря':
+                A={x.strip() for x in mine_v.split(',') if x.strip()};B={x.strip() for x in other.split(',') if x.strip()}
+                hit=bool(A&B)
+            elif name=='Герой':
+                hit=mine_v==other and mine_v!='нет героя'
+            else:
+                hit=difflib.SequenceMatcher(None,mine_v,other).ratio()>=0.6
+            if hit: print(f'   !!! «{name}» похоже на выпуск из последних {win}: {str(row[1])[:50]}'); rp+=1; break
     print('ИТОГ реестра:','нарушений нет' if rp==0 else f'нарушений {rp}: поменять ключевые колонки или каркас')
