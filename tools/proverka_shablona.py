@@ -88,4 +88,12 @@ if ROW:
         print(f'   семья каркаса: {me_f}, у прошлых выпусков: {fp[-10:]}')
         if me_f in fp[-WINDOW:]: print(f'   !!! семья «{me_f}» уже была в последних {WINDOW} выпусках'); rp+=1
         if me_f=='список' and fp[-10:].count('список')>=LIST_CAP: print(f'   !!! «список» уже {LIST_CAP} раза в последних 10 выпусках'); rp+=1
+    # длина: ступень (1000 знаков) не повторяется в последних 10 выпусках, от двух последних отличается на 3000 и больше
+    lc=next((c for c,h in enumerate(head) if h and str(h).startswith('Символов')),None)
+    if lc is not None and me[lc]:
+        def stp(v): return round(int(str(v).replace(' ',''))/1000)*1000
+        mine_l=stp(me[lc]);prev_l=[stp(data[r][lc]) for r in sorted(data) if r<ROW and data[r][lc]]
+        print(f'   длина: ступень {mine_l}, у прошлых: {prev_l[-10:]}')
+        if mine_l in prev_l[-10:]: print('   !!! такая длина (до 1000 знаков) уже была в последних 10 выпусках'); rp+=1
+        if any(abs(mine_l-x)<3000 for x in prev_l[-2:]): print('   !!! длина ближе 3000 знаков к одному из двух последних выпусков'); rp+=1
     print('ИТОГ реестра:','нарушений нет' if rp==0 else f'нарушений {rp}: поменять ключевые колонки или каркас')
