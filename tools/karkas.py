@@ -46,9 +46,15 @@ rows=list(ws.iter_rows(min_row=2,values_only=True));head=[str(h or '') for h in 
 def col(name): return next((i for i,h in enumerate(head) if h.startswith(name)),None)
 past=[r for r in rows[1:] if r and r[1]]
 CS,CC,CR,CK,CF=col('Стиль из каталога'),col('Символов'),col('Ритм'),col('Каркас'),col('Тип каркаса')
+CD=col('Итоговая длина')
 CAT={k:v[0] for k,v in S.items()};CAT.update({19:"Два голоса",20:"Ответы на реальные вопросы"})
 st_used=[int(re.match(r'\d+',str(r[CS])).group()) for r in past if r[CS] and re.match(r'\d+',str(r[CS]))]
-bands=[band(r[CC]) for r in past if r[CC]]
+def real_chars(r):
+    # если Асель уже записала итоговую длину ролика (мин:сек), берём её: минуты * 150 слов * 5.5 знака
+    v=r[CD] if CD is not None else None
+    m=re.match(r'\s*(\d+)(?::(\d+))?',str(v)) if v else None
+    return round((int(m.group(1))+int(m.group(2) or 0)/60)*150*5.5) if m else None
+bands=[band(real_chars(r) or r[CC]) for r in past if (r[CC] or real_chars(r))]
 rh=[str(r[CR]) for r in past if r[CR]]
 last_rh=[float(x) for x in re.findall(r'[\d.]+',rh[-1])] if rh else [11.5,6,15,3,10]
 kar=[str(r[CK]).split(' → ') for r in past if CK is not None and r[CK]]
