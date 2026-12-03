@@ -88,12 +88,7 @@ out.append(f"Выбрать один вариант по материалу те
 for i,(f,k,beats) in enumerate(chosen):
     fname,fdesc,_=FAM[f]
     b=free_bands[i%len(free_bands)];lo,hi=BANDS[b];chars=random.randint(lo,hi);words=round(chars/5.5)
-    avg=round(random.uniform(10,13),1)
-    while rh and abs(avg-last_rh[0])<0.8: avg=round(random.uniform(10,13),1)
-    sh=random.randint(12,22)
-    while rh and abs(sh-last_rh[2])<4: sh=random.randint(12,22)
-    lg=random.randint(1,6);sd=round(random.uniform(5.5,8),1)
-    out.append(f"\n## Вариант {i+1}: каркас «{fname}» ({f}) + стиль {k}. {CAT[k]}\nКаркас: {fdesc}.\nДлина-ориентир: полоса {b}, ≈{chars} знаков озвучки, ≈{words} слов, ≈{words/150:.0f} мин. Ритм-цель: среднее {avg}, коротких {sh}%, длинных {lg}%, разброс {sd}.\n")
+    out.append(f"\n## Вариант {i+1}: каркас «{fname}» ({f}) + стиль {k}. {CAT[k]}\nКаркас: {fdesc}.\nДлина-ориентир: полоса {b}, ≈{chars} знаков озвучки, ≈{words} слов, ≈{words/150:.0f} мин (если материала меньше, выпуск короче).\nРитм мерить после текста, при письме не держать: полосы — среднее 10–13 слов, коротких 12–22%, длинных 1–6%, разброс 5,5–8. У прошлого выпуска {rh[-1] if rh else '-'}; если выйдет почти так же, поправить несколько предложений.\n")
     cum=0;sub_done=False;seq=[];rs=[]
     ws_=[round(words*b_[-1]/100) for b_ in beats]
     if ws_[0]>130:  # вступление не больше ~55 секунд (правило Асель)
