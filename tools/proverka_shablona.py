@@ -65,4 +65,13 @@ if ROW:
         print(f'\n== реестр: строка {ROW} против строки {r}: одинаковых колонок {len(same)}')
         for s in same: print('   =',s)
         if r==ROW-1 and key: print('   !!! совпадают ключевые колонки с прошлым выпуском:',key); rp+=len(key)
+    import difflib
+    kc=next((c for c,h in enumerate(head) if h and str(h).startswith('Каркас')),None)
+    if kc is not None and me[kc]:
+        mine=str(me[kc]).split(' → ')
+        for r,row in data.items():
+            if r>=ROW or not row[kc]: continue
+            ratio=difflib.SequenceMatcher(None,mine,str(row[kc]).split(' → ')).ratio()
+            print(f'   каркас: сходство со строкой {r} = {ratio:.2f}'+('   !!! слишком похож (нужно ниже 0.5)' if ratio>=0.5 else ''))
+            if ratio>=0.5: rp+=1
     print('ИТОГ реестра:','ключевые колонки отличаются от прошлого выпуска' if rp==0 else 'поменять ключевые колонки')
