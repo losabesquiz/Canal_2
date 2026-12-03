@@ -1,13 +1,20 @@
 """Генератор каркаса для нового выпуска канала 2.
 Запуск: python3 -I tools/karkas.py 3        (3 = номер нового выпуска)
-Читает реестр (REESTR_KANAL2.xlsx), смотрит стиль, длину, ритм и каркас прошлых выпусков
-и предлагает 3 разных каркаса, которые НЕ повторяют последние выпуски.
-Каркас = последовательность шагов (код и задача шага) + длина каждого шага + цели по ритму.
+        python3 -I tools/karkas.py 3 2      (другой набор из трёх, если первый не подходит к материалу)
+Каркас = порядок шагов ПО СМЫСЛУ (роли шагов, словарь в tools/roli.py). Стиль = обёртка: голос и рамка.
+Часы, слои, залы музея — это обёртка, под ними один и тот же «список причин».
+Программа читает реестр (REESTR_KANAL2.xlsx) и предлагает 3 варианта из РАЗНЫХ семей каркаса:
+одна семья не больше 2 выпусков подряд, семья прошлого выпуска идёт в конец очереди,
+стили последних двух выпусков не берутся. Сходство с прошлыми считается по ролям, не по названиям.
 Выбор из трёх делается по материалу темы (правило Асель: стиль под материал, а не наугад),
-выбранный каркас пишется в шапку файла выпуска и в колонку реестра «Каркас (шаги)»."""
-import sys,re,random,difflib,openpyxl
+выбранный каркас пишется в шапку файла выпуска и в реестр: «Каркас (шаги)», «Тип каркаса», «Стиль из каталога»."""
+import sys,os,re,random,difflib,openpyxl
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from roli import role,roles,unknown,family_of,sim,FAM,HOME,FIT
 N=int(sys.argv[1]) if len(sys.argv)>1 else 0
-# шаги: (код, задача, доля %). Подписка в середине ставится автоматически после 2-й минуты.
+NABOR=int(sys.argv[2]) if len(sys.argv)>2 else 1
+# Обёртки стилей: (код, задача, доля %). Для семьи «список» шаги берутся отсюда;
+# у стилей 3, 10, 17 свой каркас (HOME в roli.py). Подписка в середине ставится автоматически после 2-й минуты.
 S={
 1:("Разговор за столом",[("сцена-узнавание","бытовая сцена, которую знает каждый, с числом",8),("вопросы-обещание","2–4 вопроса и обещание ответа",5),("причина-1","первая причина: факт + связь с жизнью",13),("причина-2","вторая причина, глубже",13),("причина-3","третья причина",13),("когда-давит","граница: когда это начинает мешать",12),("главный-ответ","ответ на название",14),("что-делать","что делать, из источников",13),("концовка-возврат","возврат к первой сцене с новым смыслом",9)]),
 2:("История героя по часам",[("сцена-героя","герой в конкретный час, число",8),("вопросы","вопросы героя = вопросы зрителя",4),("час-1","первый час: первый факт в сцене",12),("час-2","расчёт или проверка очевидного",8),("час-3","механизм (почему так)",13),("час-4","утешение из фактов",9),("час-5","правило с датой или неожиданный факт",11),("главный-ответ","ответ на обещание",14),("что-делать","практика",11),("концовка-тёплая","тёплый вывод о герое и зрителе",10)]),
@@ -33,37 +40,70 @@ def band(c):
     c=int(c);return 'A' if c<8800 else ('B' if c<12000 else 'C')
 wb=openpyxl.load_workbook('REESTR_KANAL2.xlsx',read_only=True);ws=wb['Реестр']
 rows=list(ws.iter_rows(min_row=2,values_only=True));head=[str(h or '') for h in rows[0]]
-def col(name): return next(i for i,h in enumerate(head) if h.startswith(name))
+def col(name): return next((i for i,h in enumerate(head) if h.startswith(name)),None)
 past=[r for r in rows[1:] if r and r[1]]
-st_used=[int(re.match(r'\d+',str(r[col('Стиль из каталога')])).group()) for r in past if r[col('Стиль из каталога')] and re.match(r'\d+',str(r[col('Стиль из каталога')]))]
-bands=[band(r[col('Символов')]) for r in past if r[col('Символов')]]
-rh=[str(r[col('Ритм')]) for r in past if r[col('Ритм')]]
+CS,CC,CR,CK,CF=col('Стиль из каталога'),col('Символов'),col('Ритм'),col('Каркас'),col('Тип каркаса')
+CAT={k:v[0] for k,v in S.items()};CAT.update({19:"Два голоса",20:"Ответы на реальные вопросы"})
+st_used=[int(re.match(r'\d+',str(r[CS])).group()) for r in past if r[CS] and re.match(r'\d+',str(r[CS]))]
+bands=[band(r[CC]) for r in past if r[CC]]
+rh=[str(r[CR]) for r in past if r[CR]]
 last_rh=[float(x) for x in re.findall(r'[\d.]+',rh[-1])] if rh else [11.5,6,15,3,10]
-kar=[str(r[col('Каркас')]).split(' → ') for r in past if 'Каркас (шаги)' in head and r[col('Каркас')]] if any(h.startswith('Каркас') for h in head) else []
+kar=[str(r[CK]).split(' → ') for r in past if CK is not None and r[CK]]
+kar_n=', '.join(str(r[0]) for r in past if CK is not None and r[CK])
+def fam_row(r):
+    if CF is not None and r[CF]: return str(r[CF]).strip()
+    return family_of(str(r[CK]).split(' → ')) if CK is not None and r[CK] else '?'
+fam_used=[fam_row(r) for r in past]
+nez=sorted({x for k in kar for x in unknown(k)})
 recent=set(st_used[-2:]);count8=st_used[-5:].count(8)
-cands=[k for k in S if k not in recent and not (k==8 and count8)]
-random.seed(N*7919);random.shuffle(cands)
+# одна семья не больше 2 выпусков подряд; семья прошлого выпуска — в конец очереди
+ban={fam_used[-1]} if len(fam_used)>=2 and fam_used[-1]==fam_used[-2] else set()
+fams=[f for f in FAM if f not in ban]
+random.seed(N*7919+NABOR*104729);random.shuffle(fams)
+fams.sort(key=lambda f:f==(fam_used[-1] if fam_used else None))
 free_bands=[b for b in 'ABC' if b not in bands[-2:]] or [b for b in 'ABC' if b!=bands[-1]]
-out=[f"# Каркас для выпуска {N}: три варианта\nПрошлые стили: {st_used}, полосы длины: {bands}, ритм прошлого: {rh[-1] if rh else '-'}\nВыбрать один по материалу темы. Записать в шапку файла и в реестр (колонка «Каркас (шаги)»).\n"]
-for i,k in enumerate(cands[:3]):
-    name,beats=S[k];b=free_bands[i%len(free_bands)];lo,hi=BANDS[b];chars=random.randint(lo,hi);words=round(chars/5.5)
+def style_for(f):
+    pool=[k for k in S if HOME.get(k,'список')=='список'] if f=='список' else FIT[f]
+    ok=[k for k in pool if k not in recent and not (k==8 and count8)]
+    return random.choice(ok or pool)
+def beats_for(f,k):
+    if FAM[f][2]: return FAM[f][2]
+    h=k if (k in S and HOME.get(k,'список')==f) else next(x for x,ff in HOME.items() if ff==f)
+    return [(c,role(c) or '?'+c,t,sh) for c,t,sh in S[h][1]]
+out=[f"# Каркас для выпуска {N}: три варианта (набор {NABOR})",
+     "Каркас = порядок шагов по смыслу (роли). Стиль = обёртка: голос и рамка. Сходство считается по ролям, не по названиям шагов.",
+     f"Прошлые выпуски: семьи каркаса {fam_used}, стили {st_used}, полосы длины {bands}, ритм прошлого {rh[-1] if rh else '-'}."]
+if ban: out.append(f"Семья «{next(iter(ban))}» была 2 выпуска подряд, в этот раз её нет.")
+if nez: out.append(f"!!! Шаги без роли в реестре: {nez}. Дописать их в tools/roli.py (ROLE), иначе сходство занижено.")
+chosen=[];skipped=[]
+for f in fams:  # вариант, похожий по ролям на один из 2 последних выпусков (0.5 и выше), пропускаем
+    if len(chosen)==3: break
+    k=style_for(f);beats=beats_for(f,k)
+    last=[round(sim([b_[1] for b_ in beats],roles(p)),2) for p in kar[-2:]]
+    if any(x>=0.5 for x in last): skipped.append(f"{f} {last}");continue
+    chosen.append((f,k,beats))
+if skipped: out.append("Пропущены, слишком похожи по ролям на 2 последних выпуска: "+'; '.join(skipped)+".")
+out.append(f"Выбрать один вариант по материалу темы (не наугад). Если ни один не подходит, другой набор: python3 -I tools/karkas.py {N} {NABOR+1}\nЗаписать в шапку файла и в реестр: «Каркас (шаги)» = шаги, «Тип каркаса» = семья, «Стиль из каталога» = стиль.\n")
+for i,(f,k,beats) in enumerate(chosen):
+    fname,fdesc,_=FAM[f]
+    b=free_bands[i%len(free_bands)];lo,hi=BANDS[b];chars=random.randint(lo,hi);words=round(chars/5.5)
     avg=round(random.uniform(10,13),1)
     while rh and abs(avg-last_rh[0])<0.8: avg=round(random.uniform(10,13),1)
     sh=random.randint(12,22)
     while rh and abs(sh-last_rh[2])<4: sh=random.randint(12,22)
     lg=random.randint(1,6);sd=round(random.uniform(5.5,8),1)
-    out.append(f"\n## Вариант {i+1}: стиль {k}. {name}\nДлина: полоса {b}, ≈{chars} знаков озвучки, ≈{words} слов, ≈{words/150:.0f} мин. Ритм-цель: среднее {avg}, коротких {sh}%, длинных {lg}%, разброс {sd}.\n")
-    cum=0;sub_done=False;seq=[]
-    ws_=[round(words*sh_/100) for _,_,sh_ in beats]
+    out.append(f"\n## Вариант {i+1}: каркас «{fname}» ({f}) + стиль {k}. {CAT[k]}\nКаркас: {fdesc}.\nДлина: полоса {b}, ≈{chars} знаков озвучки, ≈{words} слов, ≈{words/150:.0f} мин. Ритм-цель: среднее {avg}, коротких {sh}%, длинных {lg}%, разброс {sd}.\n")
+    cum=0;sub_done=False;seq=[];rs=[]
+    ws_=[round(words*b_[-1]/100) for b_ in beats]
     if ws_[0]>130:  # вступление не больше ~55 секунд (правило Асель)
         extra=ws_[0]-130;ws_[0]=130;mi=max(range(len(ws_)),key=lambda j:ws_[j]);ws_[mi]+=extra
-    for (code,task,share),w in zip(beats,ws_):
+    for (code,rl,task,share),w in zip(beats,ws_):
         start=cum/150
-        out.append(f"- **{code}** (≈{w} слов, с {int(start)}:{int((start%1)*60):02d}): {task}")
-        seq.append(code);cum+=w
+        out.append(f"- **{code}** [{rl}] (≈{w} слов, с {int(start)}:{int((start%1)*60):02d}): {task}")
+        seq.append(code);rs.append(rl);cum+=w
         if not sub_done and cum/150>=2.2:
-            out.append(f"- **подписка-середина** (1–2 фразы, ≈{int(cum/150)}:{int(((cum/150)%1)*60):02d}): своими словами, привязать к мысли этого шага");seq.append('подписка');sub_done=True
-    sims=[round(difflib.SequenceMatcher(None,seq,p).ratio(),2) for p in kar]
-    out.append(f"\nКаркас: {' → '.join(seq)}\nСходство с каркасами прошлых выпусков: {sims or 'нет данных'} (нужно ниже 0.5)")
-open(f'KARKAS_EP{N:02d}.md','w',encoding='utf-8').write('\n'.join(out)+'\n')
+            out.append(f"- **подписка** [ПОДПИСКА] (1–2 фразы, ≈{int(cum/150)}:{int(((cum/150)%1)*60):02d}): своими словами, привязать к мысли этого шага");seq.append('подписка');rs.append('ПОДПИСКА');sub_done=True
+    sims=[round(sim(rs,roles(p)),2) for p in kar]
+    out.append(f"\nШаги: {' → '.join(seq)}\nРоли: {' → '.join(rs)}\nСходство по ролям с прошлыми выпусками {kar_n}: {sims or 'нет данных'} (с двумя последними нужно ниже 0.5)")
+open(f'KARKAS_EP{N:02d}'+(f'_nabor{NABOR}' if NABOR>1 else '')+'.md','w',encoding='utf-8').write('\n'.join(out)+'\n')
 print('\n'.join(out))

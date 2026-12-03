@@ -65,13 +65,25 @@ if ROW:
         print(f'\n== реестр: строка {ROW} против строки {r}: одинаковых колонок {len(same)}')
         for s in same: print('   =',s)
         if r==ROW-1 and key: print('   !!! совпадают ключевые колонки с прошлым выпуском:',key); rp+=len(key)
-    import difflib
+    import os
+    sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+    from roli import roles,unknown,family_of,sim
+    # каркас сравниваем по РОЛЯМ шагов (tools/roli.py), не по названиям: «час-1» и «слой-1» — один и тот же пункт списка
     kc=next((c for c,h in enumerate(head) if h and str(h).startswith('Каркас')),None)
+    fc=next((c for c,h in enumerate(head) if h and str(h).startswith('Тип каркаса')),None)
     if kc is not None and me[kc]:
         mine=str(me[kc]).split(' → ')
-        for r,row in data.items():
-            if r>=ROW or not row[kc]: continue
-            ratio=difflib.SequenceMatcher(None,mine,str(row[kc]).split(' → ')).ratio()
-            print(f'   каркас: сходство со строкой {r} = {ratio:.2f}'+('   !!! слишком похож (нужно ниже 0.5)' if ratio>=0.5 else ''))
-            if ratio>=0.5: rp+=1
-    print('ИТОГ реестра:','ключевые колонки отличаются от прошлого выпуска' if rp==0 else 'поменять ключевые колонки')
+        nez=unknown(mine)
+        if nez: print('   !!! шаги без роли, дописать в tools/roli.py (иначе сходство занижено):',nez); rp+=1
+        prev=[r for r in sorted(data) if r<ROW and data[r][kc]]
+        for r in prev:
+            ratio=sim(roles(mine),roles(str(data[r][kc]).split(' → ')))
+            print(f'   каркас по ролям: сходство со строкой {r} = {ratio:.2f}'+('   ← тот же каркас (0.5 и выше)' if ratio>=0.5 else ''))
+        last2=[sim(roles(mine),roles(str(data[r][kc]).split(' → '))) for r in prev[-2:]]
+        if len(last2)==2 and min(last2)>=0.5: print('   !!! каркас похож на оба последних выпуска: третий подряд'); rp+=1
+        elif last2 and last2[-1]>=0.5: print('   каркас как у прошлого выпуска: два подряд можно, следующий выпуск должен быть на другом каркасе')
+        def fam(row): return str(row[fc]).strip() if fc is not None and row[fc] else family_of(str(row[kc]).split(' → '))
+        fp=[fam(data[r]) for r in prev[-2:]]
+        print(f'   семья каркаса: {fam(me)}, у двух прошлых: {fp}')
+        if len(fp)==2 and fp[0]==fp[1]==fam(me): print('   !!! одна семья каркаса третий раз подряд'); rp+=1
+    print('ИТОГ реестра:','нарушений нет' if rp==0 else f'нарушений {rp}: поменять ключевые колонки или каркас')
