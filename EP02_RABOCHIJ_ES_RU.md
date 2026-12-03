@@ -5,7 +5,7 @@
 
 **Текст на обложку (предложение):** ES «UNA CAJA DE 7 AÑOS» и ниже «Y 5 CAPAS DENTRO». RU «Коробка семилетней давности» и ниже «и 5 слоёв внутри».
 
-Версия 4 (3 дек): Асель решила повернуть название к самому зрителю после находки хита на 2,4 млн про вещи «на всякий случай». Сценарий переписан по шагам этого хита, материал (проверенные исследования) взят из версий 1–3 и добавлено одно новое исследование (Экердт и Бейкер, 2014). Предыдущее название было «El verdadero secreto de las personas que viven con pocas cosas (y no es el minimalismo)».
+Версия 4 (3 дек): Асель решила повернуть название к самому зрителю после находки хита на 2,4 млн про вещи «на всякий случай». Сценарий переписан по шагам этого хита, материал (проверенные исследования) взят из версий 1–3 и добавлено одно новое исследование (Экердт и Бейкер, 2014). Концовка, подписка и обещание во вступлении переписаны после проверки на шаблонность (tools/proverka_shablona.py): они повторяли выпуск 1 почти слово в слово. Предыдущее название было «El verdadero secreto de las personas que viven con pocas cosas (y no es el minimalismo)».
 
 ## Решения по сценарию (что выбрано и почему)
 - **Хит-основа (тема и устройство):** La Mente Oculta, «La Psicología de las Personas que Guardan Objetos "Por Si Algún Día Sirven"», 2,4 млн просмотров, 8,6 мин, апрель 2026, https://www.youtube.com/watch?v=3d0msMp2gTY . Разбор по шагам своими словами: HIT3_RAZBOR_LA_MENTE_OCULTA_RU.md (полный текст не сохраняли: разрешения автора нет).
@@ -34,16 +34,16 @@
 
 ---
 
-## 0. Вступление: коробка на верхней полке (≈0:55, старт ≈0:00)
+## 0. Вступление: коробка на верхней полке (≈0:57, старт ≈0:00)
 **ES.** En casi todas las casas hay una caja así. Está en lo alto del armario, donde no se llega sin una silla. Dentro hay un frasco de botones sueltos, un vestido de una boda de hace veinte años y una lata de galletas llena de hilos, donde hace mucho que no hay galletas. Esa caja lleva siete años cerrada. Cada vez que alguien propone tirarla, la respuesta es la misma. Déjala, por si acaso.
 
-No es desorden, porque la caja está muy bien cerrada. Lo curioso es que casi nunca guardamos el objeto. Guardamos otra cosa. En esa caja hay capas, y cada capa cuenta algo distinto de ti. Hoy vamos a abrirla capa por capa. Y al final te cuento qué hacen distinto las personas que viven con pocas cosas, porque se puede probar esta misma semana.
+No es desorden, porque la caja está muy bien cerrada. Lo curioso es que casi nunca guardamos el objeto. Guardamos otra cosa. En esa caja hay capas, y cada capa cuenta algo distinto de ti. Vamos a abrirla capa por capa. Las personas que viven con pocas cosas hacen algo distinto con esa caja, y eso lo dejo para el final, porque se puede probar esta misma semana.
 
 **RU.** Почти в каждом доме есть такая коробка. Она стоит на самом верху шкафа, куда не достать без стула. Внутри банка с разными пуговицами, платье со свадьбы двадцатилетней давности и жестяная коробка из-под печенья, полная ниток, где печенья давно нет. Эта коробка закрыта уже семь лет. Каждый раз, когда кто-то предлагает её выбросить, ответ один и тот же. Оставь, на всякий случай.
 
-Это не беспорядок, коробка ведь аккуратно закрыта. Любопытно, что мы почти никогда не храним сам предмет. Мы храним что-то другое. В этой коробке есть слои, и каждый слой рассказывает о тебе что-то своё. Сегодня мы откроем её слой за слоем. А в конце я расскажу, что делают иначе люди, у которых мало вещей, потому что это можно попробовать уже на этой неделе.
+Это не беспорядок, коробка ведь аккуратно закрыта. Любопытно, что мы почти никогда не храним сам предмет. Мы храним что-то другое. В этой коробке есть слои, и каждый слой рассказывает о тебе что-то своё. Откроем её слой за слоем. Люди, у которых мало вещей, поступают с такой коробкой иначе, и это я оставлю на конец, потому что это можно попробовать уже на этой неделе.
 
-## 1. Слой 1: «это моё» (≈0:54, старт ≈0:55)
+## 1. Слой 1: «это моё» (≈0:54, старт ≈0:57)
 **ES.** La primera capa es la más fácil de ver. ¿Por qué cuesta tanto soltar algo que no vale nada? En 1990, tres investigadores hicieron un experimento sencillo con unos cuarenta estudiantes de la Universidad de Cornell. A unos les regalaron una taza y les preguntaron por cuánto la venderían. A otros no les regalaron nada y les preguntaron cuánto pagarían por esa misma taza. Los que tenían la taza pedían más del doble. Era la misma taza. Solo que ahora era suya.
 
 A eso lo llamaron efecto de dotación, y desde entonces se ha repetido muchas veces con otros objetos. No dice que alguien sea apegado o terco. Dice que soltar algo que ya es nuestro se siente como perder. Así que lo primero que guardas en esa caja es muy simple. Es la palabra mío.
@@ -52,14 +52,14 @@ A eso lo llamaron efecto de dotación, y desde entonces se ha repetido muchas ve
 
 Это назвали эффектом владения, и с тех пор его много раз повторяли с другими предметами. Он не говорит, что человек привязчивый или упрямый. Он говорит, что отпустить то, что уже стало нашим, ощущается как потеря. Так что первое, что ты хранишь в этой коробке, очень простое. Это слово «моё».
 
-## 2. Слой 2: «это стоило денег» (≈1:18, старт ≈1:50)
+## 2. Слой 2: «это стоило денег» (≈1:18, старт ≈1:51)
 **ES.** La segunda capa tiene precio. ¿Cómo voy a tirar esto, si está nuevo? Esa frase no habla de la cosa. Habla del dinero que costó.
 
 Muchos crecimos en casas donde no se tiraba nada. La bolsa del pan se guardaba, el frasco vacío de café servía para los tornillos y la ropa pasaba de un hermano a otro. A eso se le llamaba saber aprovechar, y en muchas familias esa costumbre ayudó a salir adelante.
 
 En los años noventa, el psicólogo Hal Arkes vio que a la gente le molesta tanto parecer derrochadora que eso cambia lo que decide, aunque no tenga mucha lógica. En 2025, un equipo de la Universidad de Hong Kong repitió sus experimentos con 659 personas. El efecto apareció en algunos casos y en otros no. No es una regla fija. Pero en cualquier casa hay ejemplos. Los zapatos que aprietan pero costaron caros. El aparato de cocina que usamos dos veces. Tirarlos parece tirar el dinero, aunque ese dinero se gastó hace años.
 
-Si tú también vienes de una casa donde se aprovechaba todo, suscríbete al canal. Todavía quedan tres capas, y la del fondo es la más importante.
+Si te criaste en una casa así, ya sabes de qué hablo. Suscríbete al canal, porque todavía quedan tres capas y la del fondo es la más importante.
 
 **RU.** Второй слой имеет цену. Как я это выброшу, оно же новое? Эта фраза не про вещь. Она про деньги, которые за неё заплатили.
 
@@ -67,9 +67,9 @@ Si tú también vienes de una casa donde se aprovechaba todo, suscríbete al can
 
 В девяностые психолог Хэл Аркс увидел, что людям так неприятно выглядеть расточительными, что это меняет их решения, даже когда в этом мало логики. В 2025 году команда Гонконгского университета повторила его эксперименты на 659 людях. Эффект появился в одних случаях и не появился в других. Это не жёсткое правило. Но примеры есть в любом доме. Туфли, которые жмут, но стоили дорого. Кухонный прибор, которым пользовались два раза. Выбросить их кажется всё равно что выбросить деньги, хотя эти деньги потрачены много лет назад.
 
-Если ты тоже из дома, где умели беречь всё, подпишись на канал. Осталось ещё три слоя, и самый нижний из них самый важный.
+Если ты вырос в таком доме, ты понимаешь, о чём я. Подпишись на канал, потому что осталось ещё три слоя, и самый нижний из них самый важный.
 
-## 3. Слой 3: «для особого случая» (≈1:08, старт ≈3:07)
+## 3. Слой 3: «для особого случая» (≈1:08, старт ≈3:10)
 **ES.** La tercera capa ni siquiera está en la caja. Está en la vitrina. Las copas que salen solo en Navidad. Las toallas buenas, que son para cuando venga visita. La camisa que se compró hace tres años para una ocasión que nunca llegó.
 
 ¿Por qué esas cosas se quedan ahí? Los investigadores de marketing Jacqueline Rifkin y Jonah Berger hicieron seis experimentos sobre esto. En uno, a 121 personas les dieron un cuaderno nuevo. Algunas tuvieron la oportunidad de usarlo para resolver unos acertijos y no lo usaron. Después, esas personas lo usaron menos que las demás. Con una botella de vino imaginaria pasó lo mismo. Quienes imaginaron que habían decidido no abrirla una noche la veían como más especial y pensaban abrirla menos.
@@ -82,7 +82,7 @@ Los autores lo llaman espiral de lo especial. Cada vez que algo no se usa, parec
 
 Авторы назвали это спиралью особенного. Каждый раз, когда вещь не используют, она кажется чуть ценнее. И тогда подходящий момент так и не наступает, а обычная вещь превращается в сокровище. В этом слое ты хранишь праздник, который ещё не наступил.
 
-## 4. Слой 4: человек, которым ты собирался стать (≈1:11, старт ≈4:15)
+## 4. Слой 4: человек, которым ты собирался стать (≈1:11, старт ≈4:17)
 **ES.** La cuarta capa se reconoce por el polvo. Una guitarra con dos cuerdas rotas. Un libro de cocina japonesa. Unas pesas que se usaron un mes. ¿Para quién las compramos? Para alguien que íbamos a ser.
 
 David Ekerdt es investigador en la Universidad de Kansas y lleva años entrevistando a personas mayores que se mudan a una casa más pequeña. Tienen que decidir qué llevar y qué dejar. En uno de sus trabajos escribe algo que casi todos reconocemos. Mucha gente compra cosas para estrenar una nueva versión de sí misma. Músico, cocinero, deportista. Cuando esa versión no llega, las cosas se quedan.
@@ -95,7 +95,7 @@ Por eso cuesta tanto tirar la guitarra, como si eso dijera que ya no vamos a toc
 
 Поэтому гитару так трудно выбросить, будто это значит, что мы уже никогда не будем играть. Но можно посмотреть и наоборот. Купить её было способом попробовать, а попробовать что-то новое не провал, даже если не продолжил. То, что мы попробовали, остаётся в нас, лежит гитара в шкафу или нет. А то, что делают с такой гитарой люди, у которых мало вещей, связано с фотографией.
 
-## 5. Когда коробка начинает давить (≈2:14, старт ≈5:26)
+## 5. Когда коробка начинает давить (≈2:14, старт ≈5:28)
 **ES.** Hasta aquí, guardar parece inofensivo. Y con los años, ¿la caja se vacía sola? Casi nunca. El mismo Ekerdt y su colega Lindsey Baker analizaron una gran encuesta nacional de Estados Unidos con personas de más de 50 años. Cuanto mayor era la gente, menos solía regalar, vender o donar cosas. Después de los 70, cerca de 3 de cada 10 personas no se habían deshecho de nada en todo el último año. Los autores comprobaron que eso no se explicaba por la salud. Según ellos, quedarse con todo da comodidad, aunque a veces la colección termina siendo una preocupación para uno y para la familia.
 
 ¿Y una caja cerrada le hace daño a alguien? Puede que sí. En 2016, un equipo de investigadores de Estados Unidos le preguntó a 1394 personas por las cosas que tenían en casa. Tenían 54 años en promedio, y en su mayoría eran mujeres. Entre quienes sentían que sus cosas les estorbaban más, la satisfacción con la vida era menor. Esa muestra tiene un límite, porque eran personas que habían pedido ayuda por el desorden. Y el estudio no puede decir qué causa qué. Aun así, la puerta de un armario que ya no cierra bien tiene su propio peso, aunque nadie la mire.
@@ -112,7 +112,7 @@ Ojo, el problema no es la cantidad. Los investigadores del estudio de 2016 llama
 
 Но дело не в количестве. Авторы исследования 2016 года называют беспорядком такое количество вещей, которое повседневная жизнь уже не выдерживает, и они начинают мешать. Дому с сотнями книг, которые читают каждый месяц, это не грозит. Шкафу с тринадцатью шарфами, которые никто не надевает, грозит.
 
-## 6. Нижний слой: воспоминание (главный ответ) (≈0:56, старт ≈7:40)
+## 6. Нижний слой: воспоминание (главный ответ) (≈0:56, старт ≈7:42)
 **ES.** Queda la capa del fondo, la que casi nadie mira. Hace casi cuarenta años, el investigador Russell Belk propuso una idea sencilla. Nuestras cosas forman parte de quienes somos. El vestido de la boda ya no nos queda, pero es la noche en que bailamos hasta las tres. La lata de galletas con hilos es la mesa de costura de la abuela. Por eso soltarlos se siente como perder un pedazo de uno mismo.
 
 Así que esto es lo que de verdad guardas cuando guardas algo por si acaso. Casi nunca es el objeto. Es la palabra mío, el dinero que costó, la fiesta que no llegó, la persona que ibas a ser y, al fondo de todo, un pedazo de tu historia. Ahí aparece la pregunta que importa. ¿Se puede soltar la cosa y quedarse con la historia?
@@ -121,7 +121,7 @@ Así que esto es lo que de verdad guardas cuando guardas algo por si acaso. Casi
 
 Вот что ты на самом деле хранишь, когда хранишь что-то на всякий случай. Почти никогда не сам предмет. Это слово «моё», потраченные деньги, праздник, который не наступил, человек, которым ты собирался стать, и на самом дне кусочек твоей истории. И тут появляется вопрос, который важен. Можно ли отпустить вещь и оставить себе историю?
 
-## 7. Фото: что делают иначе те, у кого мало вещей (≈1:13, старт ≈8:35)
+## 7. Фото: что делают иначе те, у кого мало вещей (≈1:13, старт ≈8:38)
 **ES.** Tres investigadores de universidades de Estados Unidos lo probaron con 797 estudiantes que vivían en residencias. Antes de las vacaciones se pusieron carteles que pedían donar cosas que ya no usaban. En algunos, los carteles agregaban una frase. Antes de donar, sácale una foto. Los estudiantes que leyeron esa frase donaron más objetos, entre un 15 y un 35 por ciento más según la medición. Según los autores, la foto funciona porque quita el miedo a perder el recuerdo. Una de las autoras comentó que lo más probable es que casi nadie vuelva a mirar esas fotos. Pero saber que existen alcanza.
 
 Ojo, ese estudio no investigó a las personas que viven con pocas cosas. Investigó qué hace más fácil soltar. Y la foto ayudó a donar, no a vender. Aun así, ayuda a entender a esa gente. Lo más probable es que guarden la historia en otro lugar, en una foto o en algo que cuentan en la mesa, y no en el armario. ¿Y la guitarra? Eso sería sacarle una foto y regalársela a alguien que la vaya a tocar.
@@ -130,7 +130,7 @@ Ojo, ese estudio no investigó a las personas que viven con pocas cosas. Investi
 
 Но это исследование не изучало людей, у которых мало вещей. Оно изучало, что облегчает расставание. И фото помогло отдавать, а не продавать. И всё же оно помогает понять этих людей. Скорее всего, они хранят историю в другом месте, на фото или в рассказе за столом, а не в шкафу. А гитара? Это значило бы сфотографировать её и подарить тому, кто будет на ней играть.
 
-## 8. В руках того, кто будет пользоваться (≈1:09, старт ≈9:48)
+## 8. В руках того, кто будет пользоваться (≈1:09, старт ≈9:50)
 **ES.** Hay una segunda parte, y sale otra vez de las personas que se mudan. En un estudio de 2004, Ekerdt y su equipo entrevistaron a personas mayores que tenían que vaciar media casa. Lo que más alegría les daba era ver sus cosas en manos de alguien que las fuera a usar y cuidar como ellas. Por ejemplo, el mantel de los domingos en la mesa de una sobrina. Soltar así no se siente como perder. Se siente como pasar algo a otra persona.
 
 ¿Y qué queda cuando las cosas se van? En 2003, dos psicólogos de Estados Unidos le preguntaron a 1279 adultos qué compra los había hecho más felices. El 57 por ciento eligió algo que vivió, como un viaje, un concierto o una cena. Solo el 34 por ciento eligió un objeto. Es una encuesta y depende de cómo recuerda cada uno, pero coincide con lo que pasa en cualquier reunión familiar. Nadie cuenta la historia del horno nuevo. Todos cuentan la del viaje en que llovió los cuatro días.
@@ -139,14 +139,14 @@ Ojo, ese estudio no investigó a las personas que viven con pocas cosas. Investi
 
 А что остаётся, когда вещи уходят? В 2003 году двое американских психологов спросили 1279 взрослых, какая покупка сделала их счастливее. 57 процентов выбрали то, что они прожили: поездку, концерт или ужин. Только 34 процента выбрали предмет. Это опрос, и он зависит от того, как каждый вспоминает, но он совпадает с тем, что происходит на любом семейном застолье. Никто не рассказывает историю новой духовки. Все рассказывают историю поездки, когда четыре дня шёл дождь.
 
-## 9. Коробка сегодня вечером и конец (≈1:18, старт ≈10:57)
+## 9. Коробка сегодня вечером и конец (≈1:12, старт ≈10:60)
 **ES.** Volvamos a la caja del armario. Esta noche se puede bajar y abrir con calma. Antes de decidir qué hacer con cada cosa, vale la pena preguntarse en qué capa está. Si la guardas solo porque es tuya o porque costó dinero, quizás ya cumplió. Si es para una ocasión especial, la ocasión puede ser este domingo. Los autores de la espiral sugieren justamente eso, decidir de antemano cuándo se va a usar algo. Si es de la persona que ibas a ser, quizás a otra persona le sirva más. Y si está en la capa del fondo, sácale una foto o cuenta en voz alta de dónde viene, y después decides con tranquilidad.
 
-La caja pesaba por lo que no queríamos perder. Cuando la historia tiene otro lugar, la caja pesa mucho menos. ¿Qué hay en tu caja? ¿Una lata de galletas con hilos, una guitarra, un vestido de boda? ¿Y en qué capa está? Cuéntamelo en los comentarios. Si tú también tienes una caja así en casa, suscríbete al canal y dale like. Aquí seguimos entendiendo por qué hacemos en casa lo que hacemos todos los días. Nos vemos en el próximo.
+La caja pesaba por lo que no queríamos perder. Cuando la historia tiene otro lugar, la caja pesa mucho menos. ¿Qué hay en tu caja? ¿Una lata de galletas con hilos, una guitarra, un vestido de boda? ¿Y en qué capa está? Escríbelo abajo, porque me encantaría saber qué guarda cada casa. Si te gustó abrir esta caja conmigo, deja tu like y suscríbete al canal.
 
 **RU.** Вернёмся к коробке в шкафу. Сегодня вечером её можно снять и спокойно открыть. Прежде чем решать, что делать с каждой вещью, стоит спросить себя, в каком она слое. Если ты хранишь её только потому, что она твоя, или потому, что она стоила денег, возможно, она своё уже отслужила. Если она для особого случая, этим случаем может стать это воскресенье. Авторы спирали советуют как раз это, заранее решить, когда ты будешь ею пользоваться. Если это вещь человека, которым ты собирался стать, возможно, другому человеку она пригодится больше. А если она в нижнем слое, сфотографируй её или расскажи вслух, откуда она, и потом решай спокойно.
 
-Коробка была тяжёлой из-за того, что мы не хотели потерять. Когда у истории есть другое место, коробка весит намного меньше. Что в твоей коробке? Жестянка из-под печенья с нитками, гитара, свадебное платье? И в каком она слое? Расскажи в комментариях. Если и у тебя дома есть такая коробка, подпишись на канал и поставь лайк. Здесь мы продолжаем разбираться, почему мы дома делаем то, что делаем каждый день. До встречи в следующем видео.
+Коробка была тяжёлой из-за того, что мы не хотели потерять. Когда у истории есть другое место, коробка весит намного меньше. Что в твоей коробке? Жестянка из-под печенья с нитками, гитара, свадебное платье? И в каком она слое? Напиши внизу, мне очень интересно, что хранят в разных домах. Если тебе понравилось открывать эту коробку вместе со мной, поставь лайк и подпишись на канал.
 
 ---
 
