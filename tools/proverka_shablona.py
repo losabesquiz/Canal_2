@@ -47,6 +47,17 @@ for old in sorted(glob.glob('EP*_OZVUCHKA_ES.txt')):
     close=[k for k in sn if (abs(sn[k]-so[k])<=max(0.07*abs(so[k]),1.0))]
     print('   форма прошлого:',so,'| похожи:',close)
     problems+=len(common)+len(same_end)+len(same_beg)+(1 if len(close)>3 else 0)
+# 4) совпадения с испанскими текстами хитов конкурентов (HIT*_SCENARIO_*.md): фразы хита не берём
+def es_lines(path):
+    out=[l for l in open(path,encoding='utf-8') if re.search(r'[áéíóúñ¿¡]',l) and not re.search(r'[а-яА-Я]',l)]
+    return sents(' '.join(out))
+for hit in sorted(glob.glob('HIT*_SCENARIO_*.md')):
+    H=es_lines(hit)
+    if not H: continue
+    gh=grams(H); common=[k for k in gn if k in gh]
+    print(f'\n== против хита {hit}: общих связок {len(common)}')
+    for k in common: print('   ·',k,'| в новом:',gn[k][:80],'| в хите:',gh[k][:80])
+    problems+=len(common)
 print('\nИТОГ:', 'шаблонных совпадений нет' if problems==0 else f'есть совпадения ({problems}), переписать перед выдачей')
 
 if ROW:
