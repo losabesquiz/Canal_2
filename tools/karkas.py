@@ -93,7 +93,7 @@ chosen=[];skipped=[]
 for f in fams:  # вариант, похожий по ролям на один из 2 последних выпусков (0.5 и выше), пропускаем
     if len(chosen)==3: break
     k=style_for(f);beats=beats_for(f,k)
-    last=[round(sim([b_[1] for b_ in beats],roles(p)),2) for p in kar[-WINDOW:]]
+    last=[round(sim([b_[1] for b_ in beats],roles(p)),2) for p in kar]
     if any(x>=0.5 for x in last): skipped.append(f"{f} {last}");continue
     chosen.append((f,k,beats))
 if skipped: out.append("Пропущены, слишком похожи по ролям на последние выпуски: "+'; '.join(skipped)+".")
@@ -114,6 +114,6 @@ for i,(f,k,beats) in enumerate(chosen):
         if not sub_done and cum/150>=2.2:
             out.append(f"- **подписка** [ПОДПИСКА] (1–2 фразы, ≈{int(cum/150)}:{int(((cum/150)%1)*60):02d}): своими словами, привязать к мысли этого шага");seq.append('подписка');rs.append('ПОДПИСКА');sub_done=True
     sims=[round(sim(rs,roles(p)),2) for p in kar]
-    out.append(f"\nШаги: {' → '.join(seq)}\nРоли: {' → '.join(rs)}\nСходство по ролям с прошлыми выпусками {kar_n}: {sims or 'нет данных'} (с последними четырьмя нужно ниже 0.5)")
+    out.append(f"\nШаги: {' → '.join(seq)}\nРоли: {' → '.join(rs)}\nСходство по ролям с прошлыми выпусками {kar_n}: {sims or 'нет данных'} (со ВСЕМИ прошлыми выпусками нужно ниже 0.5)")
 open(f'KARKAS_EP{N:02d}'+(f'_nabor{NABOR}' if NABOR>1 else '')+'.md','w',encoding='utf-8').write('\n'.join(out)+'\n')
 print('\n'.join(out))
