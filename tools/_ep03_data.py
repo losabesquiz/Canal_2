@@ -1,12 +1,10 @@
 # Данные выпуска 3: главы, ES + RU. Числа цифрами; {f} после числа = женский род для озвучки.
 CH = [
-("0. Вступление (≈0:45)", [
-("Alrededor de los 25 años, la cantidad de gente que tienes cerca llega a su punto más alto. Después empieza a bajar, de forma lenta y pareja, durante toda la vida adulta. Eso sale de los números de casi 180.000 personas, y en un momento te los enseño.",
- "Примерно к 25 годам количество людей рядом с тобой достигает пика. Потом оно начинает уменьшаться, медленно и равномерно, всю взрослую жизнь. Это следует из данных почти 180 000 человек, и через минуту я их покажу."),
-("Si ya pasaste los 50, seguramente lo has notado. Un cumpleaños con la mitad de los invitados de antes, un grupo de mensajes que se quedó mudo, un nombre en la agenda que ya no sabes de quién es.",
- "Если тебе уже за 50, ты наверняка это замечал. День рождения, на который пришло вдвое меньше гостей, чем раньше, чат, который затих, имя в записной книжке, про которое ты уже не помнишь, чьё оно."),
-("Para esto se oyen tres explicaciones. Que la gente se aleja, que es cosa de la edad, o que algo cambió en ti. Voy a revisarlas una por una, como se revisa un aparato que dejó de funcionar, y la que de verdad lo explica aparece en un sitio que no te esperas.",
- "Для этого обычно слышишь три объяснения. Что люди отдаляются, что это дело возраста, или что что-то изменилось в тебе. Я проверю их по очереди, как проверяют прибор, который перестал работать, и то, что на самом деле всё объясняет, окажется в месте, которого ты не ждёшь."),
+("0. Вступление (≈0:40)", [
+("Piensa en tu último cumpleaños. ¿Cuántas personas se sentaron a la mesa? ¿Y cuántas eran hace diez años? Casi seguro que hoy son menos, y casi seguro que te lo explicaste con algo como «la gente se va» o «ya no tengo edad para eso». Voy a mostrarte que ninguna de las dos cosas lo explica del todo, y que lo que sí lo explica tiene un lado bueno que casi nadie cuenta.",
+ "Вспомни свой последний день рождения. Сколько человек сидело за столом? А сколько было десять лет назад? Почти наверняка сегодня их меньше, и почти наверняка ты объяснил это себе чем-то вроде «люди уходят» или «в моём возрасте уже не до этого». Я покажу, что ни то ни другое не объясняет этого до конца, и что настоящее объяснение имеет хорошую сторону, о которой почти никто не говорит."),
+("Lo comprobé con los datos de casi 180.000 personas, y lo que lo explica estaba en un sitio que no esperaba. Primero revisamos las tres explicaciones que se oyen siempre, una por una, como se revisa un aparato que dejó de funcionar.",
+ "Я проверил это по данным почти 180 000 человек, и объяснение нашлось там, где я не ждал. Сначала по очереди проверим три объяснения, которые слышишь всегда, как проверяют прибор, который перестал работать."),
 ]),
 ("1. Что именно уменьшается (≈1:40)", [
 ("Primero, qué se mide. En Alemania reunieron 277 estudios sobre redes sociales, con 177.635{f} personas de todas las edades. En esos datos, el círculo de gente crece hasta los 25 años más o menos, se queda parecido unos años y después baja de forma continua. La red de amistades baja. La de la familia, en cambio, se mantiene del mismo tamaño desde la adolescencia hasta la vejez.",
