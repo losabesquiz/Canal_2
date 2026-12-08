@@ -1,19 +1,55 @@
-# Описание канала для YouTube («О канале»), ES + RU (9 дек, вариант 2: общее, про ценность, без примеров роликов)
+# Описание канала для YouTube («О канале»), ES + RU (9 дек, вариант 3, по описаниям конкурентов)
+
+## Что нашла в описаниях конкурентов (NexLev, 9 дек)
+- La Caja de la Psicología (Argentina, 705 подп., хит 193 тыс.): слоган «Cada comportamiento tiene una razón», 3 общих вопроса, «что исследуем» (хобби, эмоции, деньги, дом, потребление), герой Амелия, строка «видео для развлечения и размышления, не заменяют специалиста», слоган в конце. Самый близкий к каналу 2.
+- PsychDetective (9,8 тыс. подп.): цепляющая первая строка, «канал, который разбирает разум по проверенным теориям и реальным исследованиям», 3 общих вопроса, «переводим понятно то, что психологи открывали всю жизнь», «академическая строгость + интрига», призыв подписаться, ссылка на ебук.
+- Claridad Mental (5,5 тыс. подп.): «пространство, посвящённое тому, как работает ум», список тем, цель «понять, почему мы думаем, чувствуем и действуем так, чтобы принимать лучшие решения», ссылка на ебук.
+- Sabiduría Extraordinaria (9,9 тыс. подп.): что это за канал, что это НЕ (не пустые мотивационные фразы), «каждое видео пауза, чтобы подумать иначе».
+- Silencio Orbital, космос (8,2 тыс. подп.): слоган «Ciencia que se siente», для чего смотреть (отдых, учёба, сон), чего нет (резкой музыки), строка «обучающий контент, озвучка с помощью ИИ, оригинальный сценарий», призыв подписаться.
+- Mente en Corto: две строки. Jubilarte: описание пустое.
+Общая схема, повторяющаяся у лучших: 1) слоган или первая строка; 2) 2–3 общих вопроса (не названия роликов); 3) что исследуем и для кого; 4) в чём ценность для зрителя; 5) честная строка (не заменяет специалиста / озвучка ИИ); 6) призыв подписаться.
+Что из этого моё, а не у них: подпись «источники в описании каждого ролика» — это наше правило [Я].
 
 ## Канал 1. Психология для взрослых 45+
 ES:
-Un canal de psicología para personas de 45 años en adelante. Explicamos con calma y con palabras sencillas por qué pensamos, sentimos y actuamos como lo hacemos en la vida diaria. Cada video se apoya en estudios y hechos comprobados, para que entiendas mejor tus hábitos y tu bienestar, sin juicios ni complicaciones. Las fuentes están siempre en la descripción de cada video.
+Cada hábito tiene una razón.
+¿Por qué cambian con los años nuestras costumbres, nuestros gustos y nuestra forma de descansar? ¿Qué hay detrás de lo que hacemos en casa, con la familia y con los amigos?
+Aquí exploramos, de manera sencilla y tranquila, la psicología de la vida diaria después de los 45 años: el hogar, el sueño, las relaciones, la amistad y el tiempo libre. Cada video responde una sola pregunta con estudios reales y hechos comprobados, para que te entiendas mejor y te sientas más en paz con lo que haces. Las fuentes de cada video están en su descripción.
+Los videos son informativos y de reflexión. No reemplazan el consejo de un profesional de la salud.
+Suscríbete y acompáñanos.
 RU:
-Канал о психологии для людей от 45 лет. Спокойно и простыми словами объясняем, почему мы думаем, чувствуем и поступаем так в повседневной жизни. Каждый ролик опирается на исследования и проверенные факты, чтобы вы лучше понимали свои привычки и самочувствие, без осуждения и сложностей. Источники всегда в описании ролика.
+У каждой привычки есть причина.
+Почему с годами меняются наши привычки, вкусы и то, как мы отдыхаем? Что стоит за тем, что мы делаем дома, с семьёй и друзьями?
+Здесь мы просто и спокойно исследуем психологию повседневной жизни после 45 лет: дом, сон, отношения, дружбу и свободное время. Каждый ролик отвечает на один вопрос, с реальными исследованиями и проверенными фактами, чтобы вы лучше понимали себя и спокойнее относились к тому, что делаете. Источники каждого ролика в его описании.
+Ролики информационные и для размышления. Они не заменяют совет специалиста по здоровью.
+Подписывайтесь и будьте с нами.
 
 ## Канал 2. Повседневная психология для всех
 ES:
-Un canal de psicología cotidiana para todos. Explicamos de forma clara y con ejemplos sencillos por qué tomamos las decisiones que tomamos con el dinero, las cosas y el tiempo. Cada video se basa en estudios y hechos comprobados, para que te conozcas mejor y tomes decisiones con más calma. Las fuentes están siempre en la descripción de cada video.
+Cada decisión tiene una razón.
+¿Por qué gastamos, guardamos o compramos como lo hacemos? ¿Qué hay detrás de las decisiones pequeñas que tomamos todos los días?
+Aquí exploramos, de forma sencilla y entretenida, la psicología de nuestras acciones cotidianas: el dinero, las cosas, el tiempo, el hogar y las compras. Cada video responde una sola pregunta con estudios reales y hechos comprobados, con un personaje dibujado que te acompaña, para que te conozcas mejor y decidas con más calma. Las fuentes de cada video están en su descripción.
+Los videos son informativos y de reflexión. No reemplazan el consejo de un profesional de la psicología o las finanzas.
+Suscríbete y acompáñanos.
 RU:
-Канал о повседневной психологии для всех. Ясно и на простых примерах объясняем, почему мы принимаем такие решения с деньгами, вещами и временем. Каждый ролик основан на исследованиях и проверенных фактах, чтобы вы лучше узнали себя и принимали решения спокойнее. Источники всегда в описании ролика.
+У каждого решения есть причина.
+Почему мы тратим, храним и покупаем именно так? Что стоит за маленькими решениями, которые мы принимаем каждый день?
+Здесь мы просто и увлекательно исследуем психологию повседневных поступков: деньги, вещи, время, дом и покупки. Каждый ролик отвечает на один вопрос, с реальными исследованиями и проверенными фактами и с нарисованным персонажем рядом, чтобы вы лучше узнали себя и решали спокойнее. Источники каждого ролика в его описании.
+Ролики информационные и для размышления. Они не заменяют совет специалиста по психологии или финансам.
+Подписывайтесь и будьте с нами.
+(Строку про «нарисованного персонажа» оставить, только если у канала будет постоянный ведущий.)
 
 ## Канал 3. ¡Mira Arriba!
 ES:
-Un canal de espacio y astronomía para todos los que miran al cielo con curiosidad. Explicamos de forma clara y con comparaciones fáciles de imaginar cómo funciona el universo, con datos comprobados de la NASA y de científicos. Cada video te ayuda a entender lo que ves en el cielo, y te decimos con honestidad lo que se sabe y lo que todavía no. Las fuentes están siempre en la descripción de cada video.
+El universo, explicado con lo que ves cada día.
+¿Qué estás viendo realmente cuando miras el cielo? ¿Qué se sabe del espacio, y qué todavía no?
+En ¡Mira Arriba! explicamos, con calma y con comparaciones fáciles de imaginar, cómo funciona el cosmos. Cada video responde una sola pregunta con datos comprobados de la NASA y de científicos e imágenes reales, para que entiendas mejor lo que hay sobre tu cabeza. Las fuentes de cada video están en su descripción.
+Contenido educativo sobre astronomía, con narración generada por IA.
+Suscríbete y mira arriba con nosotros.
 RU:
-Канал о космосе и астрономии для всех, кто с интересом смотрит на небо. Ясно и на понятных сравнениях объясняем, как устроена Вселенная, с проверенными данными NASA и учёных. Каждый ролик помогает понять то, что видишь в небе, и честно говорит, что известно, а что нет. Источники всегда в описании ролика.
+Вселенная, объяснённая тем, что ты видишь каждый день.
+Что ты на самом деле видишь, когда смотришь на небо? Что известно о космосе, а что ещё нет?
+В «¡Mira Arriba!» мы спокойно и на понятных сравнениях объясняем, как устроен космос. Каждый ролик отвечает на один вопрос, с проверенными данными NASA и учёных и настоящими снимками, чтобы вы лучше понимали, что находится над головой. Источники каждого ролика в его описании.
+Образовательный контент об астрономии, озвучка создана ИИ.
+Подписывайтесь и смотрите вверх вместе с нами.
+(Строка про озвучку ИИ взята по примеру Silencio Orbital. Обязательно ли это по правилам YouTube, я не проверяла.)
