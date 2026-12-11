@@ -5,3 +5,5 @@
 - Формулы названий Асель даёт сама, они записываются в FORMULY.md как есть (11 дек). Старая FORMULY_TABLICA.xlsx удалена по её просьбе: формулы были выведены неправильно.
 
 Обновление 11 дек (вечер): Life at Sea убран по её просьбе; добавлены 8 каналов (всего 27); новые колонки «Язык» и «Отметка» (⭐ El Universo Explicado, ⭐ KONTINUUM, ✔ Life Insight Psychology — её отметки, «зацепили»). Группа 6 «Наука простыми словами и как всё устроено» (Ciencia Explicada, KONTINUUM, Nie drüber nachgedacht): она согласилась поставить их отдельной нишей. Каналы не только на испанском: есть английские и немецкие.
+
+Обновление 11 дек (22:00): добавлено ещё 8 каналов (всего 35). Новые колонки «Отметка» (⭐ зацепило: El Universo Explicado, KONTINUUM, Camino de los Ancianos; ✔ Life Insight Psychology; ❓ следить: Reddit Entre Sombras, Universo Infinito, Adam Química, WUFO Español, Historia de la Tierra) и «Заметка». Новые группы: 7 «Земля, природа и доисторический мир», 8 «Истории с Reddit». Историю Земли нужно проверить повторно: 3 дек. выложили ролик «YouTube нас демонетизировал», новых нет. Вопрос Асель про RPM Inmenso Mundo Natural: оценка NexLev 5,06 $ (средний, не высокий).
