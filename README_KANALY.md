@@ -54,3 +54,5 @@ KANALY_MODA.xlsx обновлена (15 дек): 50 женских канало�
 23 дек: Асель нашла канал Élise Duval (https://www.youtube.com/channel/UCrVTqhqb3SZRD_qnjNCeveA), 4,2K подписчиков, 27 роликов, 1,05M просмотров примерно за месяц. Продаёт свои PDF через Payhip, сайт https://eliseduval.netlify.app: «La elegancia se ajusta» 212 стр. 22,99 $; «Historias del probador» 105 стр. 14,99 $; оба 29,99 $; бесплатный PDF 16 стр. без почты. Возврата нет, отзывов нет, на сайте не указано про ИИ, почта не заполнена. Ссылка на сайт стоит в профиле и в описании ролика. Добавлен в KANALY_MODA.xlsx.
 
 23 дек: Élise Duval отмечена ⭐⭐, это второй ориентир Асель вместе с Pregúntale a Cecilia.
+
+23 дек: у Асель (iPad/телефон) ссылки в Excel не нажимаются. Когда отдаёшь каналы, всегда давай кликабельную страницу https://claude.ai/artifact/3fLabCyvhaQmwozUk2BkeT (исходник pages/index.html), а не только xlsx. После правки KANALY_MODA.xlsx: python3 pages/make_page.py и обновить ту же страницу.
